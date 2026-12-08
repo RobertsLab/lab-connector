@@ -1,6 +1,117 @@
 {
   "nodes": [
     {
+      "id": "repo:project-virginica-genomics",
+      "label": "project-virginica-genomics",
+      "type": "repo",
+      "degree": 103,
+      "url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "description": "Harmonized public genomics (DNA methylation, RNA-seq, WGS) of the eastern oyster (Crassostrea virginica)",
+      "language": "Python",
+      "updated": "2026-12-01",
+      "created": "2026-12-01",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pages_url": "https://robertslab.github.io/project-virginica-genomics/"
+    },
+    {
+      "id": "species:Eastern oyster (Crassostrea virginica)",
+      "label": "Eastern oyster (Crassostrea virginica)",
+      "type": "species",
+      "degree": 10
+    },
+    {
+      "id": "method:WGBS (whole-genome bisulfite seq)",
+      "label": "WGBS (whole-genome bisulfite seq)",
+      "type": "method",
+      "degree": 13
+    },
+    {
+      "id": "method:DNA methylation",
+      "label": "DNA methylation",
+      "type": "method",
+      "degree": 30
+    },
+    {
+      "id": "method:RNA-seq",
+      "label": "RNA-seq",
+      "type": "method",
+      "degree": 63
+    },
+    {
+      "id": "method:Genome assembly / long-read",
+      "label": "Genome assembly / long-read",
+      "type": "method",
+      "degree": 33
+    },
+    {
+      "id": "method:SNP / variant calling",
+      "label": "SNP / variant calling",
+      "type": "method",
+      "degree": 6
+    },
+    {
+      "id": "omics:Genomics",
+      "label": "Genomics",
+      "type": "omics",
+      "degree": 57
+    },
+    {
+      "id": "omics:Transcriptomics",
+      "label": "Transcriptomics",
+      "type": "omics",
+      "degree": 95
+    },
+    {
+      "id": "omics:Epigenomics",
+      "label": "Epigenomics",
+      "type": "omics",
+      "degree": 38
+    },
+    {
+      "id": "keyword:methylation",
+      "label": "methylation",
+      "type": "keyword",
+      "degree": 30
+    },
+    {
+      "id": "keyword:rna-seq",
+      "label": "rna-seq",
+      "type": "keyword",
+      "degree": 18
+    },
+    {
+      "id": "keyword:wgbs",
+      "label": "wgbs",
+      "type": "keyword",
+      "degree": 13
+    },
+    {
+      "id": "keyword:klone",
+      "label": "klone",
+      "type": "keyword",
+      "degree": 15
+    },
+    {
+      "id": "keyword:genome",
+      "label": "genome",
+      "type": "keyword",
+      "degree": 40
+    },
+    {
+      "id": "dataset:raven",
+      "label": "raven",
+      "type": "dataset",
+      "degree": 5
+    },
+    {
+      "id": "dataset:ncbi",
+      "label": "ncbi",
+      "type": "dataset",
+      "degree": 11
+    },
+    {
       "id": "repo:resources",
       "label": "resources",
       "type": "repo",
@@ -8,18 +119,12 @@
       "url": "https://github.com/RobertsLab/resources",
       "description": "",
       "language": "HTML",
-      "updated": "2026-12-01",
+      "updated": "2026-12-08",
       "created": "2017-08-08",
       "stars": 22,
       "forks": 14,
       "open_issues": 27,
       "pages_url": "https://robertslab.github.io/resources/"
-    },
-    {
-      "id": "method:DNA methylation",
-      "label": "DNA methylation",
-      "type": "method",
-      "degree": 29
     },
     {
       "id": "method:Resazurin assay",
@@ -34,40 +139,10 @@
       "degree": 28
     },
     {
-      "id": "method:Genome assembly / long-read",
-      "label": "Genome assembly / long-read",
-      "type": "method",
-      "degree": 32
-    },
-    {
       "id": "method:Genome browser",
       "label": "Genome browser",
       "type": "method",
       "degree": 3
-    },
-    {
-      "id": "omics:Genomics",
-      "label": "Genomics",
-      "type": "omics",
-      "degree": 56
-    },
-    {
-      "id": "omics:Transcriptomics",
-      "label": "Transcriptomics",
-      "type": "omics",
-      "degree": 94
-    },
-    {
-      "id": "omics:Epigenomics",
-      "label": "Epigenomics",
-      "type": "omics",
-      "degree": 37
-    },
-    {
-      "id": "keyword:methylation",
-      "label": "methylation",
-      "type": "keyword",
-      "degree": 29
     },
     {
       "id": "keyword:resazurin",
@@ -88,18 +163,6 @@
       "degree": 27
     },
     {
-      "id": "keyword:klone",
-      "label": "klone",
-      "type": "keyword",
-      "degree": 14
-    },
-    {
-      "id": "keyword:genome",
-      "label": "genome",
-      "type": "keyword",
-      "degree": 39
-    },
-    {
       "id": "project:Resazurin assay development",
       "label": "Resazurin assay development",
       "type": "project",
@@ -116,12 +179,6 @@
       "label": "owl",
       "type": "dataset",
       "degree": 10
-    },
-    {
-      "id": "dataset:raven",
-      "label": "raven",
-      "type": "dataset",
-      "degree": 4
     },
     {
       "id": "repo:resazurin-explorer",
@@ -197,7 +254,7 @@
       "url": "https://github.com/RobertsLab/SHIELD",
       "description": "",
       "language": "JavaScript",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "created": "2026-06-07",
       "stars": 0,
       "forks": 0,
@@ -307,12 +364,6 @@
       "degree": 26
     },
     {
-      "id": "dataset:ncbi",
-      "label": "ncbi",
-      "type": "dataset",
-      "degree": 10
-    },
-    {
       "id": "repo:lab-website",
       "label": "lab-website",
       "type": "repo",
@@ -320,7 +371,7 @@
       "url": "https://github.com/RobertsLab/lab-website",
       "description": "",
       "language": "JavaScript",
-      "updated": "2026-11-25",
+      "updated": "2026-12-04",
       "created": "2023-06-26",
       "stars": 1,
       "forks": 1,
@@ -353,7 +404,7 @@
       "url": "https://github.com/RobertsLab/shore-line",
       "description": "",
       "language": "JavaScript",
-      "updated": "2026-12-01",
+      "updated": "2026-12-08",
       "created": "2026-10-03",
       "stars": 0,
       "forks": 0,
@@ -368,7 +419,7 @@
       "url": "https://github.com/RobertsLab/lab-connector",
       "description": "",
       "language": "Python",
-      "updated": "2026-11-23",
+      "updated": "2026-12-01",
       "created": "2026-07-08",
       "stars": 0,
       "forks": 0,
@@ -383,7 +434,7 @@
       "url": "https://github.com/RobertsLab/sams-notebook",
       "description": "Sam's Notebook",
       "language": "HTML",
-      "updated": "2026-11-05",
+      "updated": "2026-12-04",
       "created": "2018-10-23",
       "stars": 3,
       "forks": 4,
@@ -454,22 +505,10 @@
       "degree": 16
     },
     {
-      "id": "method:RNA-seq",
-      "label": "RNA-seq",
-      "type": "method",
-      "degree": 62
-    },
-    {
       "id": "method:Orthology / synteny",
       "label": "Orthology / synteny",
       "type": "method",
       "degree": 10
-    },
-    {
-      "id": "keyword:rna-seq",
-      "label": "rna-seq",
-      "type": "keyword",
-      "degree": 17
     },
     {
       "id": "keyword:genome browser",
@@ -509,30 +548,12 @@
       "url": "https://github.com/RobertsLab/project-white-whale",
       "description": "",
       "language": "Python",
-      "updated": "2026-11-29",
+      "updated": "2026-12-03",
       "created": "2025-08-28",
       "stars": 0,
       "forks": 0,
-      "open_issues": 3,
+      "open_issues": 2,
       "pages_url": "https://robertslab.github.io/project-white-whale/"
-    },
-    {
-      "id": "method:WGBS (whole-genome bisulfite seq)",
-      "label": "WGBS (whole-genome bisulfite seq)",
-      "type": "method",
-      "degree": 12
-    },
-    {
-      "id": "method:SNP / variant calling",
-      "label": "SNP / variant calling",
-      "type": "method",
-      "degree": 5
-    },
-    {
-      "id": "keyword:wgbs",
-      "label": "wgbs",
-      "type": "keyword",
-      "degree": 12
     },
     {
       "id": "repo:project-gigas-conditioning",
@@ -542,7 +563,7 @@
       "url": "https://github.com/RobertsLab/project-gigas-conditioning",
       "description": "Seed and adult conditioning of C. gigas oysters",
       "language": "Jupyter Notebook",
-      "updated": "2026-11-30",
+      "updated": "2026-12-02",
       "created": "2024-04-04",
       "stars": 0,
       "forks": 0,
@@ -557,7 +578,7 @@
       "url": "https://github.com/RobertsLab/acantha",
       "description": "",
       "language": "Python",
-      "updated": "2026-11-28",
+      "updated": "2026-12-06",
       "created": "2026-09-24",
       "stars": 0,
       "forks": 0,
@@ -1256,12 +1277,6 @@
       "forks": 0,
       "open_issues": 0,
       "pages_url": ""
-    },
-    {
-      "id": "species:Eastern oyster (Crassostrea virginica)",
-      "label": "Eastern oyster (Crassostrea virginica)",
-      "type": "species",
-      "degree": 9
     },
     {
       "id": "dataset:figshare",
@@ -2404,7 +2419,7 @@
       "id": "notebook:tumbling-oysters/65-gbm-plots",
       "label": "Gene body methylation plots",
       "type": "notebook",
-      "degree": 23,
+      "degree": 24,
       "url": "https://sr320.github.io/tumbling-oysters/posts/65-gbm-plots/index.html",
       "site": "tumbling-oysters",
       "site_title": "Tumbling Oysters",
@@ -2460,7 +2475,7 @@
       "id": "notebook:tumbling-oysters/61-gene-meth",
       "label": "Gene methylation",
       "type": "notebook",
-      "degree": 23,
+      "degree": 24,
       "url": "https://sr320.github.io/tumbling-oysters/posts/61-gene-meth/index.html",
       "site": "tumbling-oysters",
       "site_title": "Tumbling Oysters",
@@ -2582,7 +2597,7 @@
       "id": "notebook:tumbling-oysters/51-nano-next",
       "label": "Nanopore next",
       "type": "notebook",
-      "degree": 16,
+      "degree": 17,
       "url": "https://sr320.github.io/tumbling-oysters/posts/51-nano-next/index.html",
       "site": "tumbling-oysters",
       "site_title": "Tumbling Oysters",
@@ -2648,7 +2663,7 @@
       "id": "notebook:tumbling-oysters/38-klone",
       "label": "Klone",
       "type": "notebook",
-      "degree": 6,
+      "degree": 7,
       "url": "https://sr320.github.io/tumbling-oysters/posts/38-klone/index.html",
       "site": "tumbling-oysters",
       "site_title": "Tumbling Oysters",
@@ -2670,7 +2685,7 @@
       "id": "notebook:tumbling-oysters/35-myt-meth",
       "label": "Mytilus methylation",
       "type": "notebook",
-      "degree": 25,
+      "degree": 26,
       "url": "https://sr320.github.io/tumbling-oysters/posts/35-myt-meth/index.html",
       "site": "tumbling-oysters",
       "site_title": "Tumbling Oysters",
@@ -2692,7 +2707,7 @@
       "id": "notebook:tumbling-oysters/31-e5-genome-stats",
       "label": "E5 genome stats",
       "type": "notebook",
-      "degree": 25,
+      "degree": 26,
       "url": "https://sr320.github.io/tumbling-oysters/posts/31-e5-genome-stats/index.html",
       "site": "tumbling-oysters",
       "site_title": "Tumbling Oysters",
@@ -2841,7 +2856,7 @@
       "id": "notebook:sams-notebook/2026-05-19-FastQC-MultiQC---Andy-Dittman-Preliminary-RNA-seq-Data-on-Hyak",
       "label": "FastQC MultiQC - Andy Dittman Preliminary RNA-seq Data on Hyak",
       "type": "notebook",
-      "degree": 19,
+      "degree": 20,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-19-FastQC-MultiQC---Andy-Dittman-Preliminary-RNA-seq-Data-on-Hyak/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -2852,7 +2867,7 @@
       "id": "notebook:sams-notebook/2026-05-19-Genome-Assembly---C.rogercresseyi-Hembra-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
       "label": "Genome Assembly - C.rogercresseyi Hembra with PacBio HiFi Reads Using hifiasm on Hyak",
       "type": "notebook",
-      "degree": 31,
+      "degree": 32,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-19-Genome-Assembly---C.rogercresseyi-Hembra-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -2863,7 +2878,7 @@
       "id": "notebook:sams-notebook/2026-05-19-Genome-Assembly---C.rogercresseyi-Macho-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
       "label": "Genome Assembly - C.rogercresseyi Macho with PacBio HiFi Reads Using hifiasm on Hyak",
       "type": "notebook",
-      "degree": 31,
+      "degree": 32,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-19-Genome-Assembly---C.rogercresseyi-Macho-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -2907,7 +2922,7 @@
       "id": "notebook:sams-notebook/2026-05-08-Data-Received---RNA-seq-Subset-for-Andy-Dittman-and-NOAA",
       "label": "Data Received - RNA-seq Subset for Andy Dittman and NOAA",
       "type": "notebook",
-      "degree": 16,
+      "degree": 17,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-08-Data-Received---RNA-seq-Subset-for-Andy-Dittman-and-NOAA/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -2918,7 +2933,7 @@
       "id": "notebook:sams-notebook/2026-05-07-Data-Received---Sea-Lice-PacBio-Genome-Sequencing",
       "label": "Data Received - Sea Lice PacBio Genome Sequencing",
       "type": "notebook",
-      "degree": 32,
+      "degree": 33,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-07-Data-Received---Sea-Lice-PacBio-Genome-Sequencing/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -2984,7 +2999,7 @@
       "id": "notebook:sams-notebook/2026-04-10-Genome-Comparisons---Lake-Trout-PacBio-Assemblies-Flye-vs-hifiasm-Using-QUAST",
       "label": "Genome Comparisons - Lake Trout PacBio Assemblies Flye vs hifiasm Using QUAST",
       "type": "notebook",
-      "degree": 28,
+      "degree": 29,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-04-10-Genome-Comparisons---Lake-Trout-PacBio-Assemblies-Flye-vs-hifiasm-Using-QUAST/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3017,7 +3032,7 @@
       "id": "notebook:sams-notebook/2026-03-31-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
       "label": "Genome Assembly - S.namaycush Lean Ecotype with PacBio HiFi Reads Using hifiasm on Hyak",
       "type": "notebook",
-      "degree": 36,
+      "degree": 37,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-31-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3028,7 +3043,7 @@
       "id": "notebook:sams-notebook/2026-03-31-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
       "label": "Genome Assembly - S.namaycush Siscowet Ecotype with PacBio HiFi Reads Using hifiasm on Hyak",
       "type": "notebook",
-      "degree": 36,
+      "degree": 37,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-31-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3061,7 +3076,7 @@
       "id": "notebook:sams-notebook/2026-03-30-Samples-Submitted---Salmon-Kidney-Tissue-to-SolusCell-for-Cristian-Gallardo",
       "label": "Samples Submitted - Salmon Kidney Tissue to SolusCell for Cristian Gallardo",
       "type": "notebook",
-      "degree": 16,
+      "degree": 17,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-30-Samples-Submitted---Salmon-Kidney-Tissue-to-SolusCell-for-Cristian-Gallardo/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3072,7 +3087,7 @@
       "id": "notebook:sams-notebook/2026-03-26-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-Flye",
       "label": "Genome Assembly - S.namaycush Lean Ecotype with PacBio HiFi Reads Using Flye",
       "type": "notebook",
-      "degree": 37,
+      "degree": 38,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-26-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-Flye/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3083,7 +3098,7 @@
       "id": "notebook:sams-notebook/2026-03-26-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-Flye",
       "label": "Genome Assembly - S.namaycush Siscowet Ecotype with PacBio HiFi Reads Using Flye",
       "type": "notebook",
-      "degree": 37,
+      "degree": 38,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-26-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-Flye/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3094,7 +3109,7 @@
       "id": "notebook:sams-notebook/2026-03-05-Software-Installation---EGAPx-and-FCS-GX-on-Klone",
       "label": "Software Installation - EGAPx and FCS-GX on Klone",
       "type": "notebook",
-      "degree": 33,
+      "degree": 34,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-05-Software-Installation---EGAPx-and-FCS-GX-on-Klone/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3166,7 +3181,7 @@
       "id": "notebook:sams-notebook/2025-10-23-Demultiplexing---S.namaychush-PacBio-Sequencing-Using-Lima",
       "label": "Demultiplexing - S.namaychush PacBio Sequencing Using Lima",
       "type": "notebook",
-      "degree": 39,
+      "degree": 40,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-10-23-Demultiplexing---S.namaychush-PacBio-Sequencing-Using-Lima/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3221,7 +3236,7 @@
       "id": "notebook:sams-notebook/2025-07-11-DNA-Alignments---Pacific-cod-Heatwave-Genetics-Samples-Using-BWA-on-Raven",
       "label": "DNA Alignments - Pacific cod Heatwave Genetics Samples Using BWA on Raven",
       "type": "notebook",
-      "degree": 42,
+      "degree": 43,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-07-11-DNA-Alignments---Pacific-cod-Heatwave-Genetics-Samples-Using-BWA-on-Raven/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3243,7 +3258,7 @@
       "id": "notebook:sams-notebook/2025-07-07-SRA-Submission---R.philippinarum-Egg-RNA-seq-Data",
       "label": "SRA Submission - R.philippinarum Egg RNA-seq Data",
       "type": "notebook",
-      "degree": 38,
+      "degree": 39,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-07-07-SRA-Submission---R.philippinarum-Egg-RNA-seq-Data/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3254,7 +3269,7 @@
       "id": "notebook:sams-notebook/2025-06-24-Samples-Submitted---Pacific-cod-Blood-gDNA-and-Total-RNA-to-Psomagen",
       "label": "Samples Submitted - Pacific cod Blood gDNA and Total RNA to Psomagen",
       "type": "notebook",
-      "degree": 25,
+      "degree": 26,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-06-24-Samples-Submitted---Pacific-cod-Blood-gDNA-and-Total-RNA-to-Psomagen/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3375,7 +3390,7 @@
       "id": "notebook:sams-notebook/2025-04-25-DNA-RNA-Isolation-and-Quantification---G.macrocephalus-Blood-Using-Bullet-Blender-and-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit",
       "label": "DNA RNA Isolation and Quantification - G.macrocephalus Blood Using Bullet Blender and Zymo Quick DNA RNA MiniPrep Plus Kit",
       "type": "notebook",
-      "degree": 18,
+      "degree": 19,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-04-25-DNA-RNA-Isolation-and-Quantification---G.macrocephalus-Blood-Using-Bullet-Blender-and-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3419,7 +3434,7 @@
       "id": "notebook:sams-notebook/2025-04-10-DNA-RNA-Isolation-and-Quantification---G.macrocephalus-Blood-Using-Bullet-Blender-and-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit",
       "label": "DNA RNA Isolation and Quantification - G.macrocephalus Blood Using Bullet Blender and Zymo Quick DNA RNA MiniPrep Plus Kit",
       "type": "notebook",
-      "degree": 18,
+      "degree": 19,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-04-10-DNA-RNA-Isolation-and-Quantification---G.macrocephalus-Blood-Using-Bullet-Blender-and-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3474,7 +3489,7 @@
       "id": "notebook:sams-notebook/2025-01-17-Primer-Design---C.gigas-Alternative-Oxidase-AOX-Variants-Using-Primer3",
       "label": "Primer Design - C.gigas Alternative Oxidase AOX Variants Using Primer3",
       "type": "notebook",
-      "degree": 44,
+      "degree": 45,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-01-17-Primer-Design---C.gigas-Alternative-Oxidase-AOX-Variants-Using-Primer3/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3485,7 +3500,7 @@
       "id": "notebook:sams-notebook/2025-01-02-Bismark-Alignments---A.pulchra-Trimmed-Reads-Using-Bismark-on-Hyak",
       "label": "Bismark Alignments - A.pulchra Trimmed Reads Using Bismark on Hyak",
       "type": "notebook",
-      "degree": 36,
+      "degree": 37,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-01-02-Bismark-Alignments---A.pulchra-Trimmed-Reads-Using-Bismark-on-Hyak/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3496,7 +3511,7 @@
       "id": "notebook:sams-notebook/2025-01-02-Bisulfite-Genome---A.pulchra-BS-Genome-Using-Bismark",
       "label": "Bisulfite Genome - A.pulchra BS Genome Using Bismark",
       "type": "notebook",
-      "degree": 40,
+      "degree": 41,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-01-02-Bisulfite-Genome---A.pulchra-BS-Genome-Using-Bismark/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3507,7 +3522,7 @@
       "id": "notebook:ahuffmyer/2025-12-19-asca",
       "label": "ASCA Analysis for RNAseq and Lipidomics Datasets",
       "type": "notebook",
-      "degree": 53,
+      "degree": 54,
       "url": "https://ahuffmyer.github.io/posts/2025-12-19-asca.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3524,7 +3539,7 @@
       "id": "notebook:ahuffmyer/2026-01-01-goals",
       "label": "January Goals and Daily Entries",
       "type": "notebook",
-      "degree": 35,
+      "degree": 36,
       "url": "https://ahuffmyer.github.io/posts/2026-01-01-goals.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3535,7 +3550,7 @@
       "id": "notebook:ahuffmyer/2026-01-01-todos",
       "label": "All Projects To Do List",
       "type": "notebook",
-      "degree": 51,
+      "degree": 52,
       "url": "https://ahuffmyer.github.io/posts/2026-01-01-todos.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3546,7 +3561,7 @@
       "id": "notebook:ahuffmyer/2026-01-01-writing",
       "label": "Writing Project Status",
       "type": "notebook",
-      "degree": 48,
+      "degree": 49,
       "url": "https://ahuffmyer.github.io/posts/2026-01-01-writing.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3601,7 +3616,7 @@
       "id": "notebook:ahuffmyer/2026-05-01-goals",
       "label": "May Goals and Daily Entries",
       "type": "notebook",
-      "degree": 49,
+      "degree": 50,
       "url": "https://ahuffmyer.github.io/posts/2026-05-01-goals.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3667,7 +3682,7 @@
       "id": "notebook:ahuffmyer/2026-06-01-goals",
       "label": "June Goals and Daily Entries",
       "type": "notebook",
-      "degree": 50,
+      "degree": 51,
       "url": "https://ahuffmyer.github.io/posts/2026-06-01-goals.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -4096,7 +4111,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2022-01-12-16S-Analysis-in-Mothr-Part-1",
       "label": "16S Pipeline in Mothur",
       "type": "notebook",
-      "degree": 23,
+      "degree": 24,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/16S-Analysis-in-Mothr-Part-1/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4151,7 +4166,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2022-02-09-Comparing-TagSeq-between-genome-assembly-V1-and-V2",
       "label": "Comparing TagSeq between genome assembly V1 and V2",
       "type": "notebook",
-      "degree": 37,
+      "degree": 38,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Comparing-TagSeq-between-genome-assembly-V1-and-V2/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4415,7 +4430,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2022-11-28-Symbiont-gene-expression-in-Mcap2020-developmental-time-series",
       "label": "Symbiont gene expression in Mcap2020 developmental time series",
       "type": "notebook",
-      "degree": 30,
+      "degree": 31,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Symbiont-gene-expression-in-Mcap2020-developmental-time-series/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4437,7 +4452,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2022-12-05-December-2022-Goals",
       "label": "December 2022 Goals",
       "type": "notebook",
-      "degree": 25,
+      "degree": 26,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/December-2022-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4470,7 +4485,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2022-12-16-Analyzing-TagSeq-data-with-new-annotation",
       "label": "Analyzing TagSeq data with new annotation",
       "type": "notebook",
-      "degree": 39,
+      "degree": 40,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Analyzing-TagSeq-data-with-new-annotation/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4547,7 +4562,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2023-03-01-March-2023-Goals",
       "label": "March 2023 Goals",
       "type": "notebook",
-      "degree": 28,
+      "degree": 29,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/March-2023-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4569,7 +4584,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2023-03-15-E5-Deep-Dive-RNAseq-Count-Matrix-Analysis",
       "label": "E5 Deep Dive RNAseq Count Matrix Analysis",
       "type": "notebook",
-      "degree": 39,
+      "degree": 40,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-Deep-Dive-RNAseq-Count-Matrix-Analysis/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4602,7 +4617,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2023-04-01-April-2023-Goals",
       "label": "April 2023 Goals",
       "type": "notebook",
-      "degree": 31,
+      "degree": 32,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/April-2023-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4635,7 +4650,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2023-05-05-E5-Deep-Dive-RNAseq-WGCNA-Analysis",
       "label": "E5 Deep Dive RNAseq WGCNA Analysis",
       "type": "notebook",
-      "degree": 28,
+      "degree": 29,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-Deep-Dive-RNAseq-WGCNA-Analysis/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4657,7 +4672,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2023-06-02-Sanger-Sequencing-Training",
       "label": "Sanger Sequencing Training",
       "type": "notebook",
-      "degree": 40,
+      "degree": 41,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Sanger-Sequencing-Training/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4745,7 +4760,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2023-09-29-Ceabigr-correlation-matrices-attempt",
       "label": "Ceabigr correlation matrices attempt",
       "type": "notebook",
-      "degree": 25,
+      "degree": 26,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Ceabigr-correlation-matrices-attempt/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4756,7 +4771,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2023-10-02-October-2023-Goals",
       "label": "October 2023 Goals",
       "type": "notebook",
-      "degree": 18,
+      "degree": 19,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/October-2023-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4789,7 +4804,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-01-08-January-2024-Goals",
       "label": "January 2024 Goals",
       "type": "notebook",
-      "degree": 18,
+      "degree": 19,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/January-2024-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4800,7 +4815,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-02-02-Planning-WSG-USDA-sample-sizes-and-equipment-for-spring-oyster-rearing",
       "label": "Planning WSG USDA sample sizes and equipment for spring oyster rearing",
       "type": "notebook",
-      "degree": 55,
+      "degree": 56,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Planning-WSG-USDA-sample-sizes-and-equipment-for-spring-oyster-rearing/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4888,7 +4903,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-02-23-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project",
       "label": "QC of RNAseq files for Montipora capitata larval thermal tolerance 2023 project",
       "type": "notebook",
-      "degree": 28,
+      "degree": 29,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4943,7 +4958,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-03-01-March-2024-Goals",
       "label": "March 2024 Goals",
       "type": "notebook",
-      "degree": 40,
+      "degree": 41,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/March-2024-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4965,7 +4980,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-03-07-Analysis-of-Variance-Simultaneous-Component-Analyses-ASCA-for-CEABIGR-project",
       "label": "Analysis of Variance Simultaneous Component Analyses ASCA for CEABIGR project",
       "type": "notebook",
-      "degree": 44,
+      "degree": 45,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Analysis-of-Variance-Simultaneous-Component-Analyses-ASCA-for-CEABIGR-project/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4976,7 +4991,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-03-11-Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes",
       "label": "Washington Sea Grant Shellfish Growers Meeting Notes",
       "type": "notebook",
-      "degree": 73,
+      "degree": 74,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5086,7 +5101,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-04-02-April-2024-Goals",
       "label": "April 2024 Goals",
       "type": "notebook",
-      "degree": 27,
+      "degree": 28,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/April-2024-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5119,7 +5134,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-04-13-Toppoff-Sequencing-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project",
       "label": "QC of top off RNAseq files for Montipora capitata larval thermal tolerance 2023 project",
       "type": "notebook",
-      "degree": 26,
+      "degree": 27,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Toppoff-Sequencing-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5141,7 +5156,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-04-16-RNAseq-Alignment-and-Assembly-for-Mcapitata-Larval-Thermal-Tolerance-Project",
       "label": "Alignment and assembly of RNAseq reads for Montipora capitata larval thermal tolerance 2023 project",
       "type": "notebook",
-      "degree": 37,
+      "degree": 38,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/RNAseq-Alignment-and-Assembly-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5163,7 +5178,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-05-01-May-2024-Goals",
       "label": "May 2024 Goals",
       "type": "notebook",
-      "degree": 42,
+      "degree": 43,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/May-2024-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5174,7 +5189,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-05-01-Transfer-Backup-Files-on-Andromeda",
       "label": "Transfer raw sequencing data to backup Andromeda folder",
       "type": "notebook",
-      "degree": 14,
+      "degree": 15,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Transfer-Backup-Files-on-Andromeda/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5185,7 +5200,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-05-03-DESeq2-Analysis-of-Mcap-2023-RNAseq",
       "label": "DESeq2 Analysis of Montipora capitata 2023 RNAseq data",
       "type": "notebook",
-      "degree": 50,
+      "degree": 51,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/DESeq2-Analysis-of-Mcap-2023-RNAseq/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5383,7 +5398,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-06-26-DESeq-LRT-and-Functional-Enrichment-Analysis-of-Mcap2020-TagSeq-Data",
       "label": "DESeq LRT and Functional Enrichment Analysis of Mcap2020 TagSeq Data",
       "type": "notebook",
-      "degree": 47,
+      "degree": 48,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/DESeq-LRT-and-Functional-Enrichment-Analysis-of-Mcap2020-TagSeq-Data/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5416,7 +5431,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-07-01-July-2024-Goals",
       "label": "July 2024 Goals",
       "type": "notebook",
-      "degree": 45,
+      "degree": 46,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/July-2024-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5614,7 +5629,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-10-14-E5-molecular-timeseries-lipidomics-test-data-analysis",
       "label": "E5 molecular timeseries lipidomics test data analysis",
       "type": "notebook",
-      "degree": 30,
+      "degree": 31,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-molecular-timeseries-lipidomics-test-data-analysis/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5647,7 +5662,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-10-24-Writing-updates",
       "label": "Writing updates",
       "type": "notebook",
-      "degree": 48,
+      "degree": 49,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Writing-updates/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5933,7 +5948,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-02-01-All-projects-to-do-list",
       "label": "All Projects To Do List",
       "type": "notebook",
-      "degree": 51,
+      "degree": 52,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/All-projects-to-do-list/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5955,7 +5970,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-02-01-E5-timeseries-multiomic-WGCNA-Part-1",
       "label": "E5 timeseries project multiomic WGCNA Part 1",
       "type": "notebook",
-      "degree": 37,
+      "degree": 38,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-timeseries-multiomic-WGCNA-Part-1/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5966,7 +5981,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-02-01-February-2025-Goals",
       "label": "February 2025 Goals",
       "type": "notebook",
-      "degree": 55,
+      "degree": 56,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/February-2025-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5999,7 +6014,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-02-22-COTS-Project-Bioinformatics-Analysis",
       "label": "COTS Project Bioinformatic Analysis",
       "type": "notebook",
-      "degree": 39,
+      "degree": 40,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/COTS-Project-Bioinformatics-Analysis/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6010,7 +6025,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-02-24-E5-timeseries-molecular-mRNA-WGBS-machine-learning-analysis-Part-1",
       "label": "E5 timeseries molecular mRNA-WGBS machine learning analysis Part 1",
       "type": "notebook",
-      "degree": 28,
+      "degree": 29,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-timeseries-molecular-mRNA-WGBS-machine-learning-analysis-Part-1/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6032,7 +6047,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-03-01-March-2025-Goals",
       "label": "March 2025 Goals",
       "type": "notebook",
-      "degree": 42,
+      "degree": 43,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/March-2025-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6065,7 +6080,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-03-07-PolyIC-Seed-RNAseq-Planning",
       "label": "PolyIC Seed RNAseq Planning",
       "type": "notebook",
-      "degree": 48,
+      "degree": 49,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/PolyIC-Seed-RNAseq-Planning/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6098,7 +6113,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-03-15-E5-molecular-timeseries-lipidomics-prelim-analysis",
       "label": "E5 molecular timeseries lipidomics preliminary analysis",
       "type": "notebook",
-      "degree": 30,
+      "degree": 31,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-molecular-timeseries-lipidomics-prelim-analysis/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6186,7 +6201,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-04-15-Data-Transfer-Andromeda",
       "label": "Data transfer from Andromeda to Unity and Hyak",
       "type": "notebook",
-      "degree": 17,
+      "degree": 18,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Data-Transfer-Andromeda/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6505,7 +6520,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-06-30-VIMS-Resazurin-Trials-Day-1",
       "label": "VIMS Resazurin Trials Day 1",
       "type": "notebook",
-      "degree": 37,
+      "degree": 38,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/VIMS-Resazurin-Trials-Day-1/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6516,7 +6531,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-06-30-VIMS-Resazurin-Trials-Day-2",
       "label": "VIMS Resazurin Trials Day 2",
       "type": "notebook",
-      "degree": 34,
+      "degree": 35,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/VIMS-Resazurin-Trials-Day-2/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6538,7 +6553,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-07-02-VIMS-Resazurin-Trials-Day-3",
       "label": "VIMS Resazurin Trials Day 3",
       "type": "notebook",
-      "degree": 34,
+      "degree": 35,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/VIMS-Resazurin-Trials-Day-3/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6549,7 +6564,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-07-03-VIMS-Resazurin-Trials-Day-4",
       "label": "VIMS Resazurin Trials Day 4",
       "type": "notebook",
-      "degree": 43,
+      "degree": 44,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/VIMS-Resazurin-Trials-Day-4/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6615,7 +6630,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-08-01-August-2025-Goals",
       "label": "August 2025 Goals",
       "type": "notebook",
-      "degree": 50,
+      "degree": 51,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/August-2025-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6725,7 +6740,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-09-02-September-2025-Goals",
       "label": "September 2025 Goals",
       "type": "notebook",
-      "degree": 51,
+      "degree": 52,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/September-2025-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6791,7 +6806,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-09-29-Downloading-Moorea-2023-RNAseq-files-from-Genohub",
       "label": "Download and QC of Moorea 2023 RNAseq files with NCBI upload",
       "type": "notebook",
-      "degree": 33,
+      "degree": 34,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Downloading-Moorea-2023-RNAseq-files-from-Genohub/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6813,7 +6828,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-10-01-October-2025-Goals",
       "label": "October 2025 Goals",
       "type": "notebook",
-      "degree": 61,
+      "degree": 62,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/October-2025-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6868,7 +6883,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-10-16-E5-ortholog-WGCNA",
       "label": "WGCNA of ortholog expression for the E5 timeseries molecular project",
       "type": "notebook",
-      "degree": 23,
+      "degree": 24,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-ortholog-WGCNA/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6879,7 +6894,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-10-21-Reanalyze-Hawaii-2023-RNAseq-on-Unity",
       "label": "Alignment of Montipora capitata larval thermal tolerance 2023 project on Unity with STAR",
       "type": "notebook",
-      "degree": 47,
+      "degree": 48,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Reanalyze-Hawaii-2023-RNAseq-on-Unity/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6901,7 +6916,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-10-28-E5-ortholog-WGCNA-physiology-correlations",
       "label": "WGCNA with physiology correlations of ortholog expression for the E5 timeseries molecular project",
       "type": "notebook",
-      "degree": 23,
+      "degree": 24,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-ortholog-WGCNA-physiology-correlations/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6923,7 +6938,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-11-01-November-2025-Goals",
       "label": "November 2025 Goals",
       "type": "notebook",
-      "degree": 36,
+      "degree": 37,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/November-2025-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6956,7 +6971,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-11-18-ASCA-RNAseq-Analysis-Temperature-Parent-Effects",
       "label": "ASCA Analysis of Temperature and Parent Effects on Gene Expression",
       "type": "notebook",
-      "degree": 47,
+      "degree": 48,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ASCA-RNAseq-Analysis-Temperature-Parent-Effects/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6978,7 +6993,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-11-24-ASCA-Lipids-Analysis-Temperature-Parent-Effects",
       "label": "ASCA Analysis of Temperature and Parent Effects on Lipid Profiles",
       "type": "notebook",
-      "degree": 41,
+      "degree": 42,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ASCA-Lipids-Analysis-Temperature-Parent-Effects/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -7011,7 +7026,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-12-01-December-2025-Goals",
       "label": "December 2025 Goals",
       "type": "notebook",
-      "degree": 40,
+      "degree": 41,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/December-2025-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -7055,7 +7070,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-12-19-ASCA-Analysis-Methods-RNAseq-Lipids",
       "label": "ASCA Analysis for RNAseq and Lipidomics Data for the 2023 Hawaii project",
       "type": "notebook",
-      "degree": 52,
+      "degree": 53,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ASCA-Analysis-Methods-RNAseq-Lipids/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -7066,7 +7081,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2026-01-01-January-2025-Goals",
       "label": "January 2026 Goals",
       "type": "notebook",
-      "degree": 32,
+      "degree": 33,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/January-2025-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -7086,6 +7101,150 @@
     }
   ],
   "links": [
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "species:Eastern oyster (Crassostrea virginica)",
+      "relationship": "studies_species",
+      "confidence": 0.9,
+      "evidence": "Detected 'Eastern oyster (Crassostrea virginica)' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "method:WGBS (whole-genome bisulfite seq)",
+      "relationship": "uses_method",
+      "confidence": 0.9,
+      "evidence": "Detected 'WGBS (whole-genome bisulfite seq)' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "method:DNA methylation",
+      "relationship": "uses_method",
+      "confidence": 0.9,
+      "evidence": "Detected 'DNA methylation' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "method:RNA-seq",
+      "relationship": "uses_method",
+      "confidence": 0.9,
+      "evidence": "Detected 'RNA-seq' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "method:Genome assembly / long-read",
+      "relationship": "uses_method",
+      "confidence": 0.9,
+      "evidence": "Detected 'Genome assembly / long-read' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "method:SNP / variant calling",
+      "relationship": "uses_method",
+      "confidence": 0.9,
+      "evidence": "Detected 'SNP / variant calling' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "omics:Genomics",
+      "relationship": "has_omics",
+      "confidence": 0.9,
+      "evidence": "Detected 'Genomics' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "omics:Transcriptomics",
+      "relationship": "has_omics",
+      "confidence": 0.9,
+      "evidence": "Detected 'Transcriptomics' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "omics:Epigenomics",
+      "relationship": "has_omics",
+      "confidence": 0.9,
+      "evidence": "Detected 'Epigenomics' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "keyword:methylation",
+      "relationship": "shares_keyword",
+      "confidence": 0.9,
+      "evidence": "Detected 'methylation' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "keyword:rna-seq",
+      "relationship": "shares_keyword",
+      "confidence": 0.9,
+      "evidence": "Detected 'rna-seq' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "keyword:wgbs",
+      "relationship": "shares_keyword",
+      "confidence": 0.9,
+      "evidence": "Detected 'wgbs' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "keyword:klone",
+      "relationship": "shares_keyword",
+      "confidence": 0.9,
+      "evidence": "Detected 'klone' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "keyword:genome",
+      "relationship": "shares_keyword",
+      "confidence": 0.9,
+      "evidence": "Detected 'genome' in repo 'project-virginica-genomics' text",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "dataset:raven",
+      "relationship": "links_to",
+      "confidence": 0.9,
+      "evidence": "Repo 'project-virginica-genomics' references dataset host 'raven'",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
+    {
+      "source": "repo:project-virginica-genomics",
+      "target": "dataset:ncbi",
+      "relationship": "links_to",
+      "confidence": 0.9,
+      "evidence": "Repo 'project-virginica-genomics' references dataset host 'ncbi'",
+      "source_url": "https://github.com/RobertsLab/project-virginica-genomics",
+      "target_url": ""
+    },
     {
       "source": "repo:resources",
       "target": "method:DNA methylation",
@@ -35375,6 +35534,15 @@
     },
     {
       "source": "notebook:tumbling-oysters/65-gbm-plots",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: DNA methylation, methylation",
+      "source_url": "https://sr320.github.io/tumbling-oysters/posts/65-gbm-plots/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:tumbling-oysters/65-gbm-plots",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -35543,6 +35711,15 @@
       "evidence": "Weak overlap: DNA methylation, methylation",
       "source_url": "https://sr320.github.io/tumbling-oysters/posts/65-gbm-plots/index.html",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:tumbling-oysters/61-gene-meth",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: DNA methylation, methylation",
+      "source_url": "https://sr320.github.io/tumbling-oysters/posts/61-gene-meth/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:tumbling-oysters/61-gene-meth",
@@ -35888,6 +36065,15 @@
     },
     {
       "source": "notebook:tumbling-oysters/51-nano-next",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read",
+      "source_url": "https://sr320.github.io/tumbling-oysters/posts/51-nano-next/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:tumbling-oysters/51-nano-next",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -36068,6 +36254,15 @@
     },
     {
       "source": "notebook:tumbling-oysters/38-klone",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: klone",
+      "source_url": "https://sr320.github.io/tumbling-oysters/posts/38-klone/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:tumbling-oysters/38-klone",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -36101,6 +36296,15 @@
       "evidence": "Weak overlap: klone",
       "source_url": "https://sr320.github.io/tumbling-oysters/posts/38-klone/index.html",
       "target_url": "https://github.com/RobertsLab/project-ostrea-chil"
+    },
+    {
+      "source": "notebook:tumbling-oysters/35-myt-meth",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: DNA methylation, methylation",
+      "source_url": "https://sr320.github.io/tumbling-oysters/posts/35-myt-meth/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:tumbling-oysters/35-myt-meth",
@@ -36353,6 +36557,15 @@
       "evidence": "Weak overlap: Bisulfite / BS-seq",
       "source_url": "https://sr320.github.io/tumbling-oysters/posts/33-bismark-array/index.html",
       "target_url": "https://github.com/RobertsLab/project-olympia.oyster-genomic"
+    },
+    {
+      "source": "notebook:tumbling-oysters/31-e5-genome-stats",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: genome",
+      "source_url": "https://sr320.github.io/tumbling-oysters/posts/31-e5-genome-stats/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:tumbling-oysters/31-e5-genome-stats",
@@ -39398,6 +39611,15 @@
     },
     {
       "source": "notebook:sams-notebook/2026-05-19-FastQC-MultiQC---Andy-Dittman-Preliminary-RNA-seq-Data-on-Hyak",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq, rna-seq",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-19-FastQC-MultiQC---Andy-Dittman-Preliminary-RNA-seq-Data-on-Hyak/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-05-19-FastQC-MultiQC---Andy-Dittman-Preliminary-RNA-seq-Data-on-Hyak",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -39521,6 +39743,15 @@
       "evidence": "Weak overlap: RNA-seq, rna-seq",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-19-FastQC-MultiQC---Andy-Dittman-Preliminary-RNA-seq-Data-on-Hyak/index.html",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-05-19-Genome-Assembly---C.rogercresseyi-Hembra-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-19-Genome-Assembly---C.rogercresseyi-Hembra-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:sams-notebook/2026-05-19-Genome-Assembly---C.rogercresseyi-Hembra-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
@@ -39746,6 +39977,15 @@
       "evidence": "Weak overlap: genome",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-19-Genome-Assembly---C.rogercresseyi-Hembra-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
       "target_url": "https://github.com/RobertsLab/Paper-DNR-Geoduck-Proteomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-05-19-Genome-Assembly---C.rogercresseyi-Macho-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-19-Genome-Assembly---C.rogercresseyi-Macho-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:sams-notebook/2026-05-19-Genome-Assembly---C.rogercresseyi-Macho-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
@@ -40721,6 +40961,15 @@
     },
     {
       "source": "notebook:sams-notebook/2026-05-08-Data-Received---RNA-seq-Subset-for-Andy-Dittman-and-NOAA",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq, rna-seq",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-08-Data-Received---RNA-seq-Subset-for-Andy-Dittman-and-NOAA/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-05-08-Data-Received---RNA-seq-Subset-for-Andy-Dittman-and-NOAA",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -40826,6 +41075,15 @@
       "evidence": "Weak overlap: RNA-seq, rna-seq",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-08-Data-Received---RNA-seq-Subset-for-Andy-Dittman-and-NOAA/index.html",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-05-07-Data-Received---Sea-Lice-PacBio-Genome-Sequencing",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-05-07-Data-Received---Sea-Lice-PacBio-Genome-Sequencing/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:sams-notebook/2026-05-07-Data-Received---Sea-Lice-PacBio-Genome-Sequencing",
@@ -42701,6 +42959,15 @@
     },
     {
       "source": "notebook:sams-notebook/2026-04-10-Genome-Comparisons---Lake-Trout-PacBio-Assemblies-Flye-vs-hifiasm-Using-QUAST",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-04-10-Genome-Comparisons---Lake-Trout-PacBio-Assemblies-Flye-vs-hifiasm-Using-QUAST/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-04-10-Genome-Comparisons---Lake-Trout-PacBio-Assemblies-Flye-vs-hifiasm-Using-QUAST",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -43295,6 +43562,15 @@
     },
     {
       "source": "notebook:sams-notebook/2026-03-31-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, genome, klone",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-31-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-03-31-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -43535,6 +43811,15 @@
       "evidence": "Weak overlap: genome",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-31-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
       "target_url": "https://github.com/RobertsLab/Paper-DNR-Geoduck-Proteomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-03-31-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, genome, klone",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-31-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:sams-notebook/2026-03-31-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
@@ -43943,6 +44228,15 @@
     },
     {
       "source": "notebook:sams-notebook/2026-03-30-Samples-Submitted---Salmon-Kidney-Tissue-to-SolusCell-for-Cristian-Gallardo",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq, rna-seq",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-30-Samples-Submitted---Salmon-Kidney-Tissue-to-SolusCell-for-Cristian-Gallardo/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-03-30-Samples-Submitted---Salmon-Kidney-Tissue-to-SolusCell-for-Cristian-Gallardo",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -44048,6 +44342,15 @@
       "evidence": "Weak overlap: RNA-seq, rna-seq",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-30-Samples-Submitted---Salmon-Kidney-Tissue-to-SolusCell-for-Cristian-Gallardo/index.html",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-03-26-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-Flye",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, genome, klone",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-26-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-Flye/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:sams-notebook/2026-03-26-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-Flye",
@@ -44294,6 +44597,15 @@
     },
     {
       "source": "notebook:sams-notebook/2026-03-26-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-Flye",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, genome, klone",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-26-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-Flye/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-03-26-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-Flye",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -44534,6 +44846,15 @@
       "evidence": "Weak overlap: genome",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-26-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-Flye/index.html",
       "target_url": "https://github.com/RobertsLab/Paper-DNR-Geoduck-Proteomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-03-05-Software-Installation---EGAPx-and-FCS-GX-on-Klone",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq, klone, rna-seq",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-05-Software-Installation---EGAPx-and-FCS-GX-on-Klone/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:sams-notebook/2026-03-05-Software-Installation---EGAPx-and-FCS-GX-on-Klone",
@@ -45533,6 +45854,15 @@
       "evidence": "Notebook post '2025-11-06-Software-Installation---Shiny-App-Server-on-Raven' links directly to github.com/RobertsLab/resources",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-11-06-Software-Installation---Shiny-App-Server-on-Raven/index.html",
       "target_url": "https://github.com/RobertsLab/resources"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-10-23-Demultiplexing---S.namaychush-PacBio-Sequencing-Using-Lima",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: DNA methylation, Genome assembly / long-read, methylation",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-10-23-Demultiplexing---S.namaychush-PacBio-Sequencing-Using-Lima/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:sams-notebook/2025-10-23-Demultiplexing---S.namaychush-PacBio-Sequencing-Using-Lima",
@@ -46688,6 +47018,15 @@
     },
     {
       "source": "notebook:sams-notebook/2025-07-11-DNA-Alignments---Pacific-cod-Heatwave-Genetics-Samples-Using-BWA-on-Raven",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-07-11-DNA-Alignments---Pacific-cod-Heatwave-Genetics-Samples-Using-BWA-on-Raven/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-07-11-DNA-Alignments---Pacific-cod-Heatwave-Genetics-Samples-Using-BWA-on-Raven",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -47021,6 +47360,15 @@
     },
     {
       "source": "notebook:sams-notebook/2025-07-07-SRA-Submission---R.philippinarum-Egg-RNA-seq-Data",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq, rna-seq",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-07-07-SRA-Submission---R.philippinarum-Egg-RNA-seq-Data/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-07-07-SRA-Submission---R.philippinarum-Egg-RNA-seq-Data",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -47279,6 +47627,15 @@
       "evidence": "Weak overlap: RNA-seq, rna-seq",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-07-07-SRA-Submission---R.philippinarum-Egg-RNA-seq-Data/index.html",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-06-24-Samples-Submitted---Pacific-cod-Blood-gDNA-and-Total-RNA-to-Psomagen",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq, WGBS (whole-genome bisulfite seq), rna-seq, wgbs",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-06-24-Samples-Submitted---Pacific-cod-Blood-gDNA-and-Total-RNA-to-Psomagen/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:sams-notebook/2025-06-24-Samples-Submitted---Pacific-cod-Blood-gDNA-and-Total-RNA-to-Psomagen",
@@ -49334,6 +49691,15 @@
     },
     {
       "source": "notebook:sams-notebook/2025-04-25-DNA-RNA-Isolation-and-Quantification---G.macrocephalus-Blood-Using-Bullet-Blender-and-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq, rna-seq",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-04-25-DNA-RNA-Isolation-and-Quantification---G.macrocephalus-Blood-Using-Bullet-Blender-and-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-04-25-DNA-RNA-Isolation-and-Quantification---G.macrocephalus-Blood-Using-Bullet-Blender-and-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -49520,6 +49886,15 @@
       "evidence": "Weak overlap: Metabarcoding / eDNA / taxonomy",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-04-18-Trimming---Yellow-Island-eDNA-FastQs-Using-Fastp-FastQC-and-MultiQC/index.html",
       "target_url": "https://github.com/RobertsLab/laby-18s"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-04-10-DNA-RNA-Isolation-and-Quantification---G.macrocephalus-Blood-Using-Bullet-Blender-and-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq, rna-seq",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-04-10-DNA-RNA-Isolation-and-Quantification---G.macrocephalus-Blood-Using-Bullet-Blender-and-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:sams-notebook/2025-04-10-DNA-RNA-Isolation-and-Quantification---G.macrocephalus-Blood-Using-Bullet-Blender-and-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit",
@@ -49919,6 +50294,15 @@
     },
     {
       "source": "notebook:sams-notebook/2025-01-17-Primer-Design---C.gigas-Alternative-Oxidase-AOX-Variants-Using-Primer3",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-01-17-Primer-Design---C.gigas-Alternative-Oxidase-AOX-Variants-Using-Primer3/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-01-17-Primer-Design---C.gigas-Alternative-Oxidase-AOX-Variants-Using-Primer3",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -50270,6 +50654,15 @@
     },
     {
       "source": "notebook:sams-notebook/2025-01-02-Bismark-Alignments---A.pulchra-Trimmed-Reads-Using-Bismark-on-Hyak",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: WGBS (whole-genome bisulfite seq), genome, klone, wgbs",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-01-02-Bismark-Alignments---A.pulchra-Trimmed-Reads-Using-Bismark-on-Hyak/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-01-02-Bismark-Alignments---A.pulchra-Trimmed-Reads-Using-Bismark-on-Hyak",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -50492,6 +50885,15 @@
       "evidence": "Weak overlap: genome",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-01-02-Bismark-Alignments---A.pulchra-Trimmed-Reads-Using-Bismark-on-Hyak/index.html",
       "target_url": "https://github.com/RobertsLab/Paper-DNR-Geoduck-Proteomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-01-02-Bisulfite-Genome---A.pulchra-BS-Genome-Using-Bismark",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: DNA methylation, genome, methylation",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-01-02-Bisulfite-Genome---A.pulchra-BS-Genome-Using-Bismark/index.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:sams-notebook/2025-01-02-Bisulfite-Genome---A.pulchra-BS-Genome-Using-Bismark",
@@ -50762,6 +51164,15 @@
       "evidence": "Weak overlap: DNA methylation, methylation",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-01-02-Bisulfite-Genome---A.pulchra-BS-Genome-Using-Bismark/index.html",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ahuffmyer/2025-12-19-asca",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq, klone, rna-seq",
+      "source_url": "https://ahuffmyer.github.io/posts/2025-12-19-asca.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ahuffmyer/2025-12-19-asca",
@@ -51107,6 +51518,15 @@
     },
     {
       "source": "notebook:ahuffmyer/2026-01-01-goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/posts/2026-01-01-goals.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ahuffmyer/2026-01-01-goals",
       "target": "repo:polyIC-larvae",
       "relationship": "mentions",
       "confidence": 0.8,
@@ -51329,6 +51749,15 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/posts/2026-01-01-goals.html",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:ahuffmyer/2026-01-01-todos",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/posts/2026-01-01-todos.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ahuffmyer/2026-01-01-todos",
@@ -51662,6 +52091,15 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/posts/2026-01-01-todos.html",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:ahuffmyer/2026-01-01-writing",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/posts/2026-01-01-writing.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ahuffmyer/2026-01-01-writing",
@@ -53291,6 +53729,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/posts/2026-02-02-goosepointgrowth.html",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ahuffmyer/2026-05-01-goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/posts/2026-05-01-goals.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ahuffmyer/2026-05-01-goals",
@@ -55262,6 +55709,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/posts/2026-05-31-sequim-bay-assessment.html",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ahuffmyer/2026-06-01-goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/posts/2026-06-01-goals.html",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ahuffmyer/2026-06-01-goals",
@@ -62510,6 +62966,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-01-12-16S-Analysis-in-Mothr-Part-1",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/16S-Analysis-in-Mothr-Part-1/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2022-01-12-16S-Analysis-in-Mothr-Part-1",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -63056,6 +63521,15 @@
       "evidence": "Weak overlap: temperature",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/February-2022-Goals/",
       "target_url": "https://github.com/RobertsLab/OluridaSurvey2014"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2022-02-09-Comparing-TagSeq-between-genome-assembly-V1-and-V2",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, genome",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Comparing-TagSeq-between-genome-assembly-V1-and-V2/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-02-09-Comparing-TagSeq-between-genome-assembly-V1-and-V2",
@@ -66119,6 +66593,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-11-28-Symbiont-gene-expression-in-Mcap2020-developmental-time-series",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: genome",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Symbiont-gene-expression-in-Mcap2020-developmental-time-series/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2022-11-28-Symbiont-gene-expression-in-Mcap2020-developmental-time-series",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -66578,6 +67061,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-12-05-December-2022-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: genome",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/December-2022-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2022-12-05-December-2022-Goals",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -66980,6 +67472,15 @@
       "evidence": "Weak overlap: larvae",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Revising-Figures-for-Mcapitata-Development-2020-Project/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-early-gametogenic-exposure"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2022-12-16-Analyzing-TagSeq-data-with-new-annotation",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: genome",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Analyzing-TagSeq-data-with-new-annotation/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-12-16-Analyzing-TagSeq-data-with-new-annotation",
@@ -67541,6 +68042,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2023-03-01-March-2023-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/March-2023-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2023-03-01-March-2023-Goals",
       "target": "repo:lab-website",
       "relationship": "part_of_project",
       "confidence": 0.6,
@@ -67997,6 +68507,15 @@
       "evidence": "Weak overlap: mortality, temperature",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Mcapitata-Larval-Temperature-Experiment-Data-Analysis/",
       "target_url": "https://github.com/RobertsLab/OluridaSurvey2014"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2023-03-15-E5-Deep-Dive-RNAseq-Count-Matrix-Analysis",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, RNA-seq, genome",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-Deep-Dive-RNAseq-Count-Matrix-Analysis/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2023-03-15-E5-Deep-Dive-RNAseq-Count-Matrix-Analysis",
@@ -68540,6 +69059,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2023-04-01-April-2023-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/April-2023-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2023-04-01-April-2023-Goals",
       "target": "repo:lab-website",
       "relationship": "part_of_project",
       "confidence": 0.6,
@@ -69035,6 +69563,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2023-05-05-E5-Deep-Dive-RNAseq-WGCNA-Analysis",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-Deep-Dive-RNAseq-WGCNA-Analysis/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2023-05-05-E5-Deep-Dive-RNAseq-WGCNA-Analysis",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -69248,6 +69785,15 @@
       "evidence": "Weak overlap: Coral (E5 / reef corals)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/June-2023-Goals/",
       "target_url": "https://github.com/RobertsLab/marine-stress-data-atlas"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2023-06-02-Sanger-Sequencing-Training",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: genome",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Sanger-Sequencing-Training/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2023-06-02-Sanger-Sequencing-Training",
@@ -70709,6 +71255,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2023-09-29-Ceabigr-correlation-matrices-attempt",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: DNA methylation, SNP / variant calling, methylation",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Ceabigr-correlation-matrices-attempt/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2023-09-29-Ceabigr-correlation-matrices-attempt",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -70877,6 +71432,15 @@
       "evidence": "Weak overlap: DNA methylation, methylation",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Ceabigr-correlation-matrices-attempt/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2023-10-02-October-2023-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/October-2023-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2023-10-02-October-2023-Goals",
@@ -71222,6 +71786,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-01-08-January-2024-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/January-2024-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-01-08-January-2024-Goals",
       "target": "repo:lab-website",
       "relationship": "part_of_project",
       "confidence": 0.6,
@@ -71336,6 +71909,15 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/January-2024-Goals/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-02-Planning-WSG-USDA-sample-sizes-and-equipment-for-spring-oyster-rearing",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: DNA methylation, methylation",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Planning-WSG-USDA-sample-sizes-and-equipment-for-spring-oyster-rearing/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-02-Planning-WSG-USDA-sample-sizes-and-equipment-for-spring-oyster-rearing",
@@ -72914,6 +73496,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-23-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-23-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -73616,6 +74207,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-03-01-March-2024-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/March-2024-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-03-01-March-2024-Goals",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -74156,6 +74756,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-03-07-Analysis-of-Variance-Simultaneous-Component-Analyses-ASCA-for-CEABIGR-project",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "mentions",
+      "confidence": 0.8,
+      "evidence": "Notebook '2024-03-07-Analysis-of-Variance-Simultaneous-Component-Analyses-ASCA-for-CEABIGR-project' mentions repo token(s) virginica matching 'project-virginica-genomics'",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Analysis-of-Variance-Simultaneous-Component-Analyses-ASCA-for-CEABIGR-project/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-03-07-Analysis-of-Variance-Simultaneous-Component-Analyses-ASCA-for-CEABIGR-project",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -74450,6 +75059,15 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Analysis-of-Variance-Simultaneous-Component-Analyses-ASCA-for-CEABIGR-project/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-03-11-Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "mentions",
+      "confidence": 0.8,
+      "evidence": "Notebook '2024-03-11-Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes' mentions repo token(s) virginica matching 'project-virginica-genomics'",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-03-11-Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes",
@@ -75839,6 +76457,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-02-April-2024-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/April-2024-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-02-April-2024-Goals",
       "target": "repo:SHIELD",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -76685,6 +77312,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-13-Toppoff-Sequencing-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Toppoff-Sequencing-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-13-Toppoff-Sequencing-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -77051,6 +77687,15 @@
       "evidence": "Weak overlap: larvae",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/UT-Sydney-Lipid-Metabolite-Processing/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-early-gametogenic-exposure"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-16-RNAseq-Alignment-and-Assembly-for-Mcapitata-Larval-Thermal-Tolerance-Project",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/RNAseq-Alignment-and-Assembly-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-16-RNAseq-Alignment-and-Assembly-for-Mcapitata-Larval-Thermal-Tolerance-Project",
@@ -77693,6 +78338,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-05-01-May-2024-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/May-2024-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-05-01-May-2024-Goals",
       "target": "repo:vims-resazurin",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -77981,6 +78635,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-05-01-Transfer-Backup-Files-on-Andromeda",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Transfer-Backup-Files-on-Andromeda/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-05-01-Transfer-Backup-Files-on-Andromeda",
       "target": "repo:project-lake-trout",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -78077,6 +78740,15 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Transfer-Backup-Files-on-Andromeda/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-05-03-DESeq2-Analysis-of-Mcap-2023-RNAseq",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/DESeq2-Analysis-of-Mcap-2023-RNAseq/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-05-03-DESeq2-Analysis-of-Mcap-2023-RNAseq",
@@ -82022,6 +82694,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-26-DESeq-LRT-and-Functional-Enrichment-Analysis-of-Mcap2020-TagSeq-Data",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: genome",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/DESeq-LRT-and-Functional-Enrichment-Analysis-of-Mcap2020-TagSeq-Data/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-26-DESeq-LRT-and-Functional-Enrichment-Analysis-of-Mcap2020-TagSeq-Data",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -82694,6 +83375,15 @@
       "evidence": "Weak overlap: temperature",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Point-Whitney-Field-Day-June-28-2024/",
       "target_url": "https://github.com/RobertsLab/OluridaSurvey2014"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-07-01-July-2024-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/July-2024-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-07-01-July-2024-Goals",
@@ -87386,6 +88076,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-10-14-E5-molecular-timeseries-lipidomics-test-data-analysis",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-molecular-timeseries-lipidomics-test-data-analysis/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-10-14-E5-molecular-timeseries-lipidomics-test-data-analysis",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -88058,6 +88757,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Larval-sampling-at-Point-Whitney-21-October/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-10-24-Writing-updates",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Writing-updates/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-10-24-Writing-updates",
@@ -93965,6 +94673,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-01-All-projects-to-do-list",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/All-projects-to-do-list/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-01-All-projects-to-do-list",
       "target": "repo:resources",
       "relationship": "part_of_project",
       "confidence": 0.6,
@@ -94325,6 +95042,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-01-E5-timeseries-multiomic-WGCNA-Part-1",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: DNA methylation, RNA-seq, WGBS (whole-genome bisulfite seq), methylation, wgbs",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-timeseries-multiomic-WGCNA-Part-1/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-01-E5-timeseries-multiomic-WGCNA-Part-1",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -94547,6 +95273,15 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-timeseries-multiomic-WGCNA-Part-1/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-01-February-2025-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq, klone",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/February-2025-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-01-February-2025-Goals",
@@ -95630,6 +96365,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-22-COTS-Project-Bioinformatics-Analysis",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, RNA-seq, genome",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/COTS-Project-Bioinformatics-Analysis/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-22-COTS-Project-Bioinformatics-Analysis",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -95888,6 +96632,15 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/COTS-Project-Bioinformatics-Analysis/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-24-E5-timeseries-molecular-mRNA-WGBS-machine-learning-analysis-Part-1",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: DNA methylation, WGBS (whole-genome bisulfite seq), methylation, wgbs",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-timeseries-molecular-mRNA-WGBS-machine-learning-analysis-Part-1/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-24-E5-timeseries-molecular-mRNA-WGBS-machine-learning-analysis-Part-1",
@@ -96446,6 +97199,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Point-Whitney-Field-Day-27-Feb-2025/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-03-01-March-2025-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/March-2025-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-03-01-March-2025-Goals",
@@ -97301,6 +98063,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Testing-resazurin-readings-on-FLx800-instrument/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-03-07-PolyIC-Seed-RNAseq-Planning",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq, SNP / variant calling",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/PolyIC-Seed-RNAseq-Planning/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-03-07-PolyIC-Seed-RNAseq-Planning",
@@ -98399,6 +99170,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/PolyIC-Seed-Resazurin-Trials-13-March/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-03-15-E5-molecular-timeseries-lipidomics-prelim-analysis",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-molecular-timeseries-lipidomics-prelim-analysis/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-03-15-E5-molecular-timeseries-lipidomics-prelim-analysis",
@@ -100379,6 +101159,15 @@
       "evidence": "Weak overlap: temperature",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-timeseries-energy-state-exploratory-analysis/",
       "target_url": "https://github.com/RobertsLab/OluridaSurvey2014"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-04-15-Data-Transfer-Andromeda",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Data-Transfer-Andromeda/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-04-15-Data-Transfer-Andromeda",
@@ -108275,6 +109064,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-06-30-VIMS-Resazurin-Trials-Day-1",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "mentions",
+      "confidence": 0.8,
+      "evidence": "Notebook '2025-06-30-VIMS-Resazurin-Trials-Day-1' mentions repo token(s) virginica matching 'project-virginica-genomics'",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/VIMS-Resazurin-Trials-Day-1/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-06-30-VIMS-Resazurin-Trials-Day-1",
       "target": "repo:resources",
       "relationship": "part_of_project",
       "confidence": 0.6,
@@ -108515,6 +109313,15 @@
       "evidence": "Weak overlap: mortality, temperature",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/VIMS-Resazurin-Trials-Day-1/",
       "target_url": "https://github.com/RobertsLab/OluridaSurvey2014"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-06-30-VIMS-Resazurin-Trials-Day-2",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "mentions",
+      "confidence": 0.8,
+      "evidence": "Notebook '2025-06-30-VIMS-Resazurin-Trials-Day-2' mentions repo token(s) virginica matching 'project-virginica-genomics'",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/VIMS-Resazurin-Trials-Day-2/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-06-30-VIMS-Resazurin-Trials-Day-2",
@@ -109022,6 +109829,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-07-02-VIMS-Resazurin-Trials-Day-3",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "mentions",
+      "confidence": 0.8,
+      "evidence": "Notebook '2025-07-02-VIMS-Resazurin-Trials-Day-3' mentions repo token(s) virginica matching 'project-virginica-genomics'",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/VIMS-Resazurin-Trials-Day-3/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-07-02-VIMS-Resazurin-Trials-Day-3",
       "target": "repo:resources",
       "relationship": "part_of_project",
       "confidence": 0.6,
@@ -109262,6 +110078,15 @@
       "evidence": "Weak overlap: temperature",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/VIMS-Resazurin-Trials-Day-3/",
       "target_url": "https://github.com/RobertsLab/OluridaSurvey2014"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-07-03-VIMS-Resazurin-Trials-Day-4",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "mentions",
+      "confidence": 0.8,
+      "evidence": "Notebook '2025-07-03-VIMS-Resazurin-Trials-Day-4' mentions repo token(s) virginica matching 'project-virginica-genomics'",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/VIMS-Resazurin-Trials-Day-4/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-07-03-VIMS-Resazurin-Trials-Day-4",
@@ -111206,6 +112031,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Oyster-Oxygen-Resazurin-Correlations-Round-2/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-08-01-August-2025-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/August-2025-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-08-01-August-2025-Goals",
@@ -113828,6 +114662,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-09-02-September-2025-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/September-2025-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-09-02-September-2025-Goals",
       "target": "repo:resources",
       "relationship": "part_of_project",
       "confidence": 0.6,
@@ -115592,6 +116435,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-09-29-Downloading-Moorea-2023-RNAseq-files-from-Genohub",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Downloading-Moorea-2023-RNAseq-files-from-Genohub/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-09-29-Downloading-Moorea-2023-RNAseq-files-from-Genohub",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -116192,6 +117044,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Growth-analysis-of-outplants-at-Manchester/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-10-01-October-2025-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/October-2025-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-10-01-October-2025-Goals",
@@ -117698,6 +118559,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-10-16-E5-ortholog-WGCNA",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-ortholog-WGCNA/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-10-16-E5-ortholog-WGCNA",
       "target": "repo:lab-website",
       "relationship": "part_of_project",
       "confidence": 0.6,
@@ -117821,6 +118691,15 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-ortholog-WGCNA/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-10-21-Reanalyze-Hawaii-2023-RNAseq-on-Unity",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Genome assembly / long-read, RNA-seq, genome",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Reanalyze-Hawaii-2023-RNAseq-on-Unity/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-10-21-Reanalyze-Hawaii-2023-RNAseq-on-Unity",
@@ -118409,6 +119288,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-10-28-E5-ortholog-WGCNA-physiology-correlations",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-ortholog-WGCNA-physiology-correlations/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-10-28-E5-ortholog-WGCNA-physiology-correlations",
       "target": "repo:lab-website",
       "relationship": "part_of_project",
       "confidence": 0.6,
@@ -118865,6 +119753,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Preparations-for-winter-at-Point-Whitney/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-11-01-November-2025-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/November-2025-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-11-01-November-2025-Goals",
@@ -119363,6 +120260,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-11-18-ASCA-RNAseq-Analysis-Temperature-Parent-Effects",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ASCA-RNAseq-Analysis-Temperature-Parent-Effects/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-11-18-ASCA-RNAseq-Analysis-Temperature-Parent-Effects",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -119738,6 +120644,15 @@
       "evidence": "Weak overlap: Coral (E5 / reef corals)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-individual-species-ortholog-WGCNA/",
       "target_url": "https://github.com/RobertsLab/marine-stress-data-atlas"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-11-24-ASCA-Lipids-Analysis-Temperature-Parent-Effects",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ASCA-Lipids-Analysis-Temperature-Parent-Effects/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-11-24-ASCA-Lipids-Analysis-Temperature-Parent-Effects",
@@ -120737,6 +121652,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Resazurin-trials-of-gill-tissue/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-12-01-December-2025-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/December-2025-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-12-01-December-2025-Goals",
@@ -122054,6 +122978,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-12-19-ASCA-Analysis-Methods-RNAseq-Lipids",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq, klone",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ASCA-Analysis-Methods-RNAseq-Lipids/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-12-19-ASCA-Analysis-Methods-RNAseq-Lipids",
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -122393,6 +123326,15 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ASCA-Analysis-Methods-RNAseq-Lipids/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2026-01-01-January-2025-Goals",
+      "target": "repo:project-virginica-genomics",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: RNA-seq",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/January-2025-Goals/",
+      "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2026-01-01-January-2025-Goals",

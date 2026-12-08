@@ -1,8 +1,8 @@
 {
   "counts": {
-    "nodes": 652,
-    "edges": 12877,
-    "repos": 108,
+    "nodes": 653,
+    "edges": 12980,
+    "repos": 109,
     "notebooks": 440,
     "by_type": {
       "dataset": 9,
@@ -12,7 +12,7 @@
       "omics": 6,
       "person": 3,
       "project": 13,
-      "repo": 108,
+      "repo": 109,
       "species": 20
     }
   },
@@ -126,7 +126,7 @@
   "top_connected_notebooks": [
     {
       "notebook": "Washington Sea Grant Shellfish Growers Meeting Notes",
-      "repo_connections": 59,
+      "repo_connections": 60,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes/",
       "example_repos": "10K-seed-Cgigas; BBC; OluridaSurvey2014; Paper-DNR-Geoduck-Proteomics; Paper-geoduck-eelgrass-OA"
     },
@@ -143,10 +143,10 @@
       "example_repos": "10K-seed-Cgigas; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; SHIELD; acantha"
     },
     {
-      "notebook": "Launching experiment at Manchester and maintaining stocks at Point Whitney",
+      "notebook": "Hatchery field day at Point Whitney April 3 2024",
       "repo_connections": 44,
-      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Launching-experiment-at-Manchester-and-maintaining-stocks-at-Point-Whitney/",
-      "example_repos": "10K-seed-Cgigas; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; SHIELD; acantha"
+      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hatchery-field-day-at-Point-Whitney-April-3-2024/",
+      "example_repos": "10K-seed-Cgigas; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; Paper-oly-adult-temp-food; SHIELD"
     },
     {
       "notebook": "PolyIC Seed Resazurin Assay Testing",
@@ -155,15 +155,9 @@
       "example_repos": "10K-seed-Cgigas; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; SHIELD; acantha"
     },
     {
-      "notebook": "Hatchery field day at Point Whitney April 3 2024",
+      "notebook": "Launching experiment at Manchester and maintaining stocks at Point Whitney",
       "repo_connections": 44,
-      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hatchery-field-day-at-Point-Whitney-April-3-2024/",
-      "example_repos": "10K-seed-Cgigas; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; Paper-oly-adult-temp-food; SHIELD"
-    },
-    {
-      "notebook": "Sampling 10K seed oyster project at UW",
-      "repo_connections": 43,
-      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Sampling-10K-seed-oyster-project-at-UW/",
+      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Launching-experiment-at-Manchester-and-maintaining-stocks-at-Point-Whitney/",
       "example_repos": "10K-seed-Cgigas; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; SHIELD; acantha"
     },
     {
@@ -173,15 +167,27 @@
       "example_repos": "10K-seed-Cgigas; BBC; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; SHIELD"
     },
     {
-      "notebook": "PolyIC Seed Resazurin Assay January 28 and 29 2025",
+      "notebook": "10K seed outplant preparations",
       "repo_connections": 43,
-      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/PolyIC-Seed-Resazurin-Jan-28-and-29-2025/",
+      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/10K-seed-outplant-preparations/",
       "example_repos": "10K-seed-Cgigas; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; SHIELD; acantha"
     },
     {
-      "notebook": "Initial analysis of resazurin metabolic rates in 10K Seed oysters",
+      "notebook": "Sampling 10K seed oyster project at UW",
       "repo_connections": 43,
-      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Initial-analysis-of-resazurin-metabolic-rates-in-10K-Seed-oysters/",
+      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Sampling-10K-seed-oyster-project-at-UW/",
+      "example_repos": "10K-seed-Cgigas; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; SHIELD; acantha"
+    },
+    {
+      "notebook": "October 2025 Goals",
+      "repo_connections": 43,
+      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/October-2025-Goals/",
+      "example_repos": "10K-seed-Cgigas; MOPE; OluridaSurvey2014; SHIELD; acantha"
+    },
+    {
+      "notebook": "PolyIC Seed Resazurin Assay January 28 and 29 2025",
+      "repo_connections": 43,
+      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/PolyIC-Seed-Resazurin-Jan-28-and-29-2025/",
       "example_repos": "10K-seed-Cgigas; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; SHIELD; acantha"
     },
     {
@@ -197,21 +203,15 @@
       "example_repos": "10K-seed-Cgigas; BBC; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; SHIELD"
     },
     {
-      "notebook": "10K seed outplant preparations",
+      "notebook": "Initial analysis of resazurin metabolic rates in 10K Seed oysters",
       "repo_connections": 43,
-      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/10K-seed-outplant-preparations/",
+      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Initial-analysis-of-resazurin-metabolic-rates-in-10K-Seed-oysters/",
       "example_repos": "10K-seed-Cgigas; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; SHIELD; acantha"
     },
     {
-      "notebook": "Point Whitney Field Day 26 Feb 2025",
+      "notebook": "USDA Families Resazurin Trials 13 May 2025",
       "repo_connections": 42,
-      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Point-Whitney-Field-Day-27-Feb-2025/",
-      "example_repos": "10K-seed-Cgigas; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; SHIELD; acantha"
-    },
-    {
-      "notebook": "USDA Families Resazurin Trials 6 May 2025",
-      "repo_connections": 42,
-      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/USDA-Families-Resazurin-Trials-6-May/",
+      "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/USDA-Families-Resazurin-Trials-13-May/",
       "example_repos": "10K-seed-Cgigas; BBC; OluridaSurvey2014; Paper-geoduck-eelgrass-OA; SHIELD"
     }
   ],
@@ -256,9 +256,9 @@
     },
     {
       "label": "Eastern oyster (Crassostrea virginica)",
-      "repos": 3,
+      "repos": 4,
       "notebooks": 6,
-      "total": 9
+      "total": 10
     },
     {
       "label": "Barnacle",
@@ -324,9 +324,15 @@
     },
     {
       "label": "RNA-seq",
-      "repos": 11,
+      "repos": 12,
       "notebooks": 51,
-      "total": 62
+      "total": 63
+    },
+    {
+      "label": "Genome assembly / long-read",
+      "repos": 14,
+      "notebooks": 19,
+      "total": 33
     },
     {
       "label": "WGCNA",
@@ -335,16 +341,10 @@
       "total": 33
     },
     {
-      "label": "Genome assembly / long-read",
-      "repos": 13,
-      "notebooks": 19,
-      "total": 32
-    },
-    {
       "label": "DNA methylation",
-      "repos": 19,
+      "repos": 20,
       "notebooks": 10,
-      "total": 29
+      "total": 30
     },
     {
       "label": "Genome annotation",
@@ -372,9 +372,9 @@
     },
     {
       "label": "WGBS (whole-genome bisulfite seq)",
-      "repos": 8,
+      "repos": 9,
       "notebooks": 4,
-      "total": 12
+      "total": 13
     },
     {
       "label": "Bisulfite / BS-seq",
@@ -578,5 +578,5 @@
       "evidence": "Notebook post '2026-04-10-Genome-Comparisons---Lake-Trout-PacBio-Assemblies-Flye-vs-hifiasm-Using-QUAST' links directly to github.com/RobertsLab/resources"
     }
   ],
-  "possible_connection_count": 7844
+  "possible_connection_count": 7925
 }
