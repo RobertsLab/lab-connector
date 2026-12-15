@@ -1,6 +1,63 @@
 {
   "nodes": [
     {
+      "id": "repo:lab-memory-bot",
+      "label": "lab-memory-bot",
+      "type": "repo",
+      "degree": 51,
+      "url": "https://github.com/RobertsLab/lab-memory-bot",
+      "description": "",
+      "language": "Python",
+      "updated": "2026-12-15",
+      "created": "2026-12-14",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pages_url": ""
+    },
+    {
+      "id": "species:Lake trout (Salvelinus namaycush)",
+      "label": "Lake trout (Salvelinus namaycush)",
+      "type": "species",
+      "degree": 17
+    },
+    {
+      "id": "keyword:conditioning",
+      "label": "conditioning",
+      "type": "keyword",
+      "degree": 26
+    },
+    {
+      "id": "keyword:klone",
+      "label": "klone",
+      "type": "keyword",
+      "degree": 16
+    },
+    {
+      "id": "project:Lake trout genome",
+      "label": "Lake trout genome",
+      "type": "project",
+      "degree": 15
+    },
+    {
+      "id": "dataset:gannet",
+      "label": "gannet",
+      "type": "dataset",
+      "degree": 8
+    },
+    {
+      "id": "dataset:owl",
+      "label": "owl",
+      "type": "dataset",
+      "degree": 11
+    },
+    {
+      "id": "dataset:raven",
+      "label": "raven",
+      "type": "dataset",
+      "degree": 6
+    },
+    {
       "id": "repo:project-virginica-genomics",
       "label": "project-virginica-genomics",
       "type": "repo",
@@ -88,22 +145,10 @@
       "degree": 13
     },
     {
-      "id": "keyword:klone",
-      "label": "klone",
-      "type": "keyword",
-      "degree": 15
-    },
-    {
       "id": "keyword:genome",
       "label": "genome",
       "type": "keyword",
       "degree": 40
-    },
-    {
-      "id": "dataset:raven",
-      "label": "raven",
-      "type": "dataset",
-      "degree": 5
     },
     {
       "id": "dataset:ncbi",
@@ -115,15 +160,15 @@
       "id": "repo:resources",
       "label": "resources",
       "type": "repo",
-      "degree": 228,
+      "degree": 182,
       "url": "https://github.com/RobertsLab/resources",
       "description": "",
       "language": "HTML",
-      "updated": "2026-12-08",
+      "updated": "2026-12-15",
       "created": "2017-08-08",
       "stars": 22,
       "forks": 14,
-      "open_issues": 27,
+      "open_issues": 23,
       "pages_url": "https://robertslab.github.io/resources/"
     },
     {
@@ -151,12 +196,6 @@
       "degree": 94
     },
     {
-      "id": "keyword:thermal",
-      "label": "thermal",
-      "type": "keyword",
-      "degree": 75
-    },
-    {
       "id": "keyword:annotation",
       "label": "annotation",
       "type": "keyword",
@@ -167,18 +206,6 @@
       "label": "Resazurin assay development",
       "type": "project",
       "degree": 94
-    },
-    {
-      "id": "dataset:gannet",
-      "label": "gannet",
-      "type": "dataset",
-      "degree": 7
-    },
-    {
-      "id": "dataset:owl",
-      "label": "owl",
-      "type": "dataset",
-      "degree": 10
     },
     {
       "id": "repo:resazurin-explorer",
@@ -202,6 +229,12 @@
       "degree": 148
     },
     {
+      "id": "keyword:thermal",
+      "label": "thermal",
+      "type": "keyword",
+      "degree": 74
+    },
+    {
       "id": "keyword:temperature",
       "label": "temperature",
       "type": "keyword",
@@ -215,7 +248,7 @@
       "url": "https://github.com/RobertsLab/vims-resazurin",
       "description": "",
       "language": "R",
-      "updated": "2026-11-12",
+      "updated": "2026-12-09",
       "created": "2025-06-30",
       "stars": 0,
       "forks": 0,
@@ -254,7 +287,7 @@
       "url": "https://github.com/RobertsLab/SHIELD",
       "description": "",
       "language": "JavaScript",
-      "updated": "2026-12-07",
+      "updated": "2026-12-15",
       "created": "2026-06-07",
       "stars": 0,
       "forks": 0,
@@ -266,12 +299,6 @@
       "label": "hardening",
       "type": "keyword",
       "degree": 77
-    },
-    {
-      "id": "keyword:conditioning",
-      "label": "conditioning",
-      "type": "keyword",
-      "degree": 25
     },
     {
       "id": "keyword:larvae",
@@ -404,7 +431,7 @@
       "url": "https://github.com/RobertsLab/shore-line",
       "description": "",
       "language": "JavaScript",
-      "updated": "2026-12-08",
+      "updated": "2026-12-15",
       "created": "2026-10-03",
       "stars": 0,
       "forks": 0,
@@ -419,7 +446,7 @@
       "url": "https://github.com/RobertsLab/lab-connector",
       "description": "",
       "language": "Python",
-      "updated": "2026-12-01",
+      "updated": "2026-12-08",
       "created": "2026-07-08",
       "stars": 0,
       "forks": 0,
@@ -470,7 +497,7 @@
       "url": "https://github.com/RobertsLab/manchester-hardening",
       "description": "Oyster thermal hardening experiment at Manchester research station in spring 2025",
       "language": "",
-      "updated": "2026-11-04",
+      "updated": "2026-12-08",
       "created": "2025-06-02",
       "stars": 0,
       "forks": 0,
@@ -499,12 +526,6 @@
       "pages_url": "https://robertslab.github.io/project-lake-trout/"
     },
     {
-      "id": "species:Lake trout (Salvelinus namaycush)",
-      "label": "Lake trout (Salvelinus namaycush)",
-      "type": "species",
-      "degree": 16
-    },
-    {
       "id": "method:Orthology / synteny",
       "label": "Orthology / synteny",
       "type": "method",
@@ -529,12 +550,6 @@
       "degree": 20
     },
     {
-      "id": "project:Lake trout genome",
-      "label": "Lake trout genome",
-      "type": "project",
-      "degree": 14
-    },
-    {
       "id": "dataset:sra",
       "label": "sra",
       "type": "dataset",
@@ -548,11 +563,11 @@
       "url": "https://github.com/RobertsLab/project-white-whale",
       "description": "",
       "language": "Python",
-      "updated": "2026-12-03",
+      "updated": "2026-12-15",
       "created": "2025-08-28",
       "stars": 0,
       "forks": 0,
-      "open_issues": 2,
+      "open_issues": 3,
       "pages_url": "https://robertslab.github.io/project-white-whale/"
     },
     {
@@ -578,7 +593,7 @@
       "url": "https://github.com/RobertsLab/acantha",
       "description": "",
       "language": "Python",
-      "updated": "2026-12-06",
+      "updated": "2026-12-13",
       "created": "2026-09-24",
       "stars": 0,
       "forks": 0,
@@ -2220,7 +2235,7 @@
       "id": "notebook:tumbling-oysters/82-trout-recip-pav",
       "label": "Trout reciprocal PAV",
       "type": "notebook",
-      "degree": 3,
+      "degree": 4,
       "url": "https://sr320.github.io/tumbling-oysters/posts/82-trout-recip-pav/index.html",
       "site": "tumbling-oysters",
       "site_title": "Tumbling Oysters",
@@ -2231,7 +2246,7 @@
       "id": "notebook:tumbling-oysters/81-trout-mapping-diff",
       "label": "Trout mapping differences",
       "type": "notebook",
-      "degree": 9,
+      "degree": 10,
       "url": "https://sr320.github.io/tumbling-oysters/posts/81-trout-mapping-diff/index.html",
       "site": "tumbling-oysters",
       "site_title": "Tumbling Oysters",
@@ -2253,7 +2268,7 @@
       "id": "notebook:tumbling-oysters/79-trout-synteny",
       "label": "Trout synteny",
       "type": "notebook",
-      "degree": 8,
+      "degree": 9,
       "url": "https://sr320.github.io/tumbling-oysters/posts/79-trout-synteny/index.html",
       "site": "tumbling-oysters",
       "site_title": "Tumbling Oysters",
@@ -2264,7 +2279,7 @@
       "id": "notebook:tumbling-oysters/78-trout-lift-over",
       "label": "Trout lift-over",
       "type": "notebook",
-      "degree": 5,
+      "degree": 6,
       "url": "https://sr320.github.io/tumbling-oysters/posts/78-trout-lift-over/index.html",
       "site": "tumbling-oysters",
       "site_title": "Tumbling Oysters",
@@ -2292,7 +2307,7 @@
       "id": "notebook:tumbling-oysters/76-lake-trout-gene-pheno",
       "label": "Lake trout gene-phenotype",
       "type": "notebook",
-      "degree": 8,
+      "degree": 9,
       "url": "https://sr320.github.io/tumbling-oysters/posts/76-lake-trout-gene-pheno/index.html",
       "site": "tumbling-oysters",
       "site_title": "Tumbling Oysters",
@@ -2663,7 +2678,7 @@
       "id": "notebook:tumbling-oysters/38-klone",
       "label": "Klone",
       "type": "notebook",
-      "degree": 7,
+      "degree": 8,
       "url": "https://sr320.github.io/tumbling-oysters/posts/38-klone/index.html",
       "site": "tumbling-oysters",
       "site_title": "Tumbling Oysters",
@@ -2999,7 +3014,7 @@
       "id": "notebook:sams-notebook/2026-04-10-Genome-Comparisons---Lake-Trout-PacBio-Assemblies-Flye-vs-hifiasm-Using-QUAST",
       "label": "Genome Comparisons - Lake Trout PacBio Assemblies Flye vs hifiasm Using QUAST",
       "type": "notebook",
-      "degree": 29,
+      "degree": 30,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-04-10-Genome-Comparisons---Lake-Trout-PacBio-Assemblies-Flye-vs-hifiasm-Using-QUAST/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3032,7 +3047,7 @@
       "id": "notebook:sams-notebook/2026-03-31-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
       "label": "Genome Assembly - S.namaycush Lean Ecotype with PacBio HiFi Reads Using hifiasm on Hyak",
       "type": "notebook",
-      "degree": 37,
+      "degree": 38,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-31-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3043,7 +3058,7 @@
       "id": "notebook:sams-notebook/2026-03-31-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
       "label": "Genome Assembly - S.namaycush Siscowet Ecotype with PacBio HiFi Reads Using hifiasm on Hyak",
       "type": "notebook",
-      "degree": 37,
+      "degree": 38,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-31-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3087,7 +3102,7 @@
       "id": "notebook:sams-notebook/2026-03-26-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-Flye",
       "label": "Genome Assembly - S.namaycush Lean Ecotype with PacBio HiFi Reads Using Flye",
       "type": "notebook",
-      "degree": 38,
+      "degree": 39,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-26-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-Flye/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3098,7 +3113,7 @@
       "id": "notebook:sams-notebook/2026-03-26-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-Flye",
       "label": "Genome Assembly - S.namaycush Siscowet Ecotype with PacBio HiFi Reads Using Flye",
       "type": "notebook",
-      "degree": 38,
+      "degree": 39,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-26-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-Flye/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3109,7 +3124,7 @@
       "id": "notebook:sams-notebook/2026-03-05-Software-Installation---EGAPx-and-FCS-GX-on-Klone",
       "label": "Software Installation - EGAPx and FCS-GX on Klone",
       "type": "notebook",
-      "degree": 34,
+      "degree": 35,
       "url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-05-Software-Installation---EGAPx-and-FCS-GX-on-Klone/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3181,7 +3196,7 @@
       "id": "notebook:sams-notebook/2025-10-23-Demultiplexing---S.namaychush-PacBio-Sequencing-Using-Lima",
       "label": "Demultiplexing - S.namaychush PacBio Sequencing Using Lima",
       "type": "notebook",
-      "degree": 40,
+      "degree": 41,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-10-23-Demultiplexing---S.namaychush-PacBio-Sequencing-Using-Lima/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3247,7 +3262,7 @@
       "id": "notebook:sams-notebook/2025-07-08-DNA-Isolation-Quantification-and-Concentration---S.namaycush-Siscowet-Liver-Samples-Using-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit",
       "label": "DNA Isolation Quantification and Concentration - S.namaycush Siscowet Liver Samples Using Zymo Quick-DNA RNA MiniPrep Plus Kit",
       "type": "notebook",
-      "degree": 5,
+      "degree": 6,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-07-08-DNA-Isolation-Quantification-and-Concentration---S.namaycush-Siscowet-Liver-Samples-Using-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3324,7 +3339,7 @@
       "id": "notebook:sams-notebook/2025-05-13-RNA-Quantification---C.gigas-Lifestage-Carryover-RNA-Samples-Using-Qubit-High-Sensitivity-RNA-Assay",
       "label": "RNA Quantification - C.gigas Lifestage Carryover RNA Samples Using Qubit High Sensitivity RNA Assay",
       "type": "notebook",
-      "degree": 31,
+      "degree": 32,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-05-13-RNA-Quantification---C.gigas-Lifestage-Carryover-RNA-Samples-Using-Qubit-High-Sensitivity-RNA-Assay/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3456,7 +3471,7 @@
       "id": "notebook:sams-notebook/2025-03-10-DNA-Concentration---S.namaycush-DNA-from-20250220-Using-SpeedVac",
       "label": "DNA Concentration - S.namaycush DNA from 20250220 Using SpeedVac",
       "type": "notebook",
-      "degree": 5,
+      "degree": 6,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-03-10-DNA-Concentration---S.namaycush-DNA-from-20250220-Using-SpeedVac/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3467,7 +3482,7 @@
       "id": "notebook:sams-notebook/2025-02-20-DNA-Isolation-and-Quantification---S.namaycush-Liver",
       "label": "DNA Isolation and Quantification - S.namaycush Liver",
       "type": "notebook",
-      "degree": 5,
+      "degree": 6,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-02-20-DNA-Isolation-and-Quantification---S.namaycush-Liver/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3500,7 +3515,7 @@
       "id": "notebook:sams-notebook/2025-01-02-Bismark-Alignments---A.pulchra-Trimmed-Reads-Using-Bismark-on-Hyak",
       "label": "Bismark Alignments - A.pulchra Trimmed Reads Using Bismark on Hyak",
       "type": "notebook",
-      "degree": 37,
+      "degree": 38,
       "url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-01-02-Bismark-Alignments---A.pulchra-Trimmed-Reads-Using-Bismark-on-Hyak/index.html",
       "site": "sams-notebook",
       "site_title": "Sam's Notebook",
@@ -3522,7 +3537,7 @@
       "id": "notebook:ahuffmyer/2025-12-19-asca",
       "label": "ASCA Analysis for RNAseq and Lipidomics Datasets",
       "type": "notebook",
-      "degree": 54,
+      "degree": 55,
       "url": "https://ahuffmyer.github.io/posts/2025-12-19-asca.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3572,7 +3587,7 @@
       "id": "notebook:ahuffmyer/2026-01-06-manchester",
       "label": "Checking on Manchester oyster outplants",
       "type": "notebook",
-      "degree": 48,
+      "degree": 47,
       "url": "https://ahuffmyer.github.io/posts/2026-01-06-manchester.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3627,7 +3642,7 @@
       "id": "notebook:ahuffmyer/2026-05-18-protocol-westcott-hardening",
       "label": "Protocol - oyster stress hardening for Westcott outplanting",
       "type": "notebook",
-      "degree": 49,
+      "degree": 48,
       "url": "https://ahuffmyer.github.io/posts/2026-05-18-protocol-westcott-hardening.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3649,7 +3664,7 @@
       "id": "notebook:ahuffmyer/2026-05-28-manchester-assessment",
       "label": "Assessing oysters at Manchester for hardening project",
       "type": "notebook",
-      "degree": 47,
+      "degree": 48,
       "url": "https://ahuffmyer.github.io/posts/2026-05-28-manchester-assessment.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3693,7 +3708,7 @@
       "id": "notebook:ahuffmyer/2026-06-03-analyzing-manchester-stress-survival",
       "label": "Analyzing Manchester project stress test survival data",
       "type": "notebook",
-      "degree": 41,
+      "degree": 40,
       "url": "https://ahuffmyer.github.io/posts/2026-06-03-analyzing-manchester-stress-survival.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3704,7 +3719,7 @@
       "id": "notebook:ahuffmyer/2026-06-04-point-whitney-seed-hardening",
       "label": "Starting a new round of seed hardening at Point Whitney - Week 1",
       "type": "notebook",
-      "degree": 47,
+      "degree": 46,
       "url": "https://ahuffmyer.github.io/posts/2026-06-04-point-whitney-seed-hardening.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3715,7 +3730,7 @@
       "id": "notebook:ahuffmyer/2026-06-05-campus-seed-hardening",
       "label": "Starting a new round of seed hardening on UW campus",
       "type": "notebook",
-      "degree": 46,
+      "degree": 45,
       "url": "https://ahuffmyer.github.io/posts/2026-06-05-campus-seed-hardening.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3737,7 +3752,7 @@
       "id": "notebook:ahuffmyer/2026-06-08-point-whitney-seed-hardening",
       "label": "Week 2 of seed hardening at Point Whitney",
       "type": "notebook",
-      "degree": 47,
+      "degree": 46,
       "url": "https://ahuffmyer.github.io/posts/2026-06-08-point-whitney-seed-hardening.html",
       "site": "ahuffmyer",
       "site_title": "Ariana's Lab Notebook",
@@ -3946,7 +3961,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2021-11-01-November-2021-Goals",
       "label": "November 2021 Goals",
       "type": "notebook",
-      "degree": 17,
+      "degree": 18,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/November-2021-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4034,7 +4049,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2021-12-22-Pocillopora-acuta-Symbiont-Integration-Moorea-December-2021",
       "label": "Pocillopora acuta Symbiont Integration Moorea December 2021",
       "type": "notebook",
-      "degree": 35,
+      "degree": 34,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Pocillopora-acuta-Symbiont-Integration-Moorea-December-2021/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4221,7 +4236,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2022-04-08-Montipora-capitata-2021-larval-temperature-experiment-sample-processing",
       "label": "Montipora capitata 2021 larval temperature experiment sample processing",
       "type": "notebook",
-      "degree": 36,
+      "degree": 35,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Montipora-capitata-2021-larval-temperature-experiment-sample-processing/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4287,7 +4302,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2022-05-02-May-2022-Goals",
       "label": "May 2022 Goals",
       "type": "notebook",
-      "degree": 18,
+      "degree": 17,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/May-2022-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4298,7 +4313,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2022-06-01-June-2022-Goals",
       "label": "June 2022 Goals",
       "type": "notebook",
-      "degree": 18,
+      "degree": 17,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/June-2022-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4375,7 +4390,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2022-09-18-Moorea-2022-Coral-Spawning-and-Field-Expedition-Daily-Entry",
       "label": "Moorea 2022 Coral Spawning and Field Expedition Daily Entry",
       "type": "notebook",
-      "degree": 38,
+      "degree": 37,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Moorea-2022-Coral-Spawning-and-Field-Expedition-Daily-Entry/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4441,7 +4456,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2022-11-29-Analyzing-Acropora-larval-metabolism-experiment-respirometry-data",
       "label": "Analyzing Acropora larval metabolism experiment respirometry data",
       "type": "notebook",
-      "degree": 36,
+      "degree": 35,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Analyzing-Acropora-larval-metabolism-experiment-respirometry-data/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4573,7 +4588,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2023-03-13-Mcapitata-Larval-Temperature-Experiment-Data-Analysis",
       "label": "Mcapitata Larval Temperature Experiment Data Analysis",
       "type": "notebook",
-      "degree": 39,
+      "degree": 38,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Mcapitata-Larval-Temperature-Experiment-Data-Analysis/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4639,7 +4654,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2023-05-04-Process-to-apply-for-US-CITES-export-permit",
       "label": "Process to apply for US CITES export permit",
       "type": "notebook",
-      "degree": 36,
+      "degree": 35,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Process-to-apply-for-US-CITES-export-permit/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4650,7 +4665,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2023-05-05-E5-Deep-Dive-RNAseq-WGCNA-Analysis",
       "label": "E5 Deep Dive RNAseq WGCNA Analysis",
       "type": "notebook",
-      "degree": 29,
+      "degree": 28,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-Deep-Dive-RNAseq-WGCNA-Analysis/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4683,7 +4698,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2023-06-15-Hawaii-2023-Coral-Spawning-and-Field-Expedition-Daily-Entry",
       "label": "Hawaii 2023 Coral Spawning and Field Expedition Daily Entry",
       "type": "notebook",
-      "degree": 37,
+      "degree": 36,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hawaii-2023-Coral-Spawning-and-Field-Expedition-Daily-Entry/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4705,7 +4720,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2023-07-31-F1F2-project-data-analysis-Hawaii-2023",
       "label": "F1F2 project data analysis Hawaii 2023",
       "type": "notebook",
-      "degree": 35,
+      "degree": 34,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/F1F2-project-data-analysis-Hawaii-2023/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4815,7 +4830,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-02-02-Planning-WSG-USDA-sample-sizes-and-equipment-for-spring-oyster-rearing",
       "label": "Planning WSG USDA sample sizes and equipment for spring oyster rearing",
       "type": "notebook",
-      "degree": 56,
+      "degree": 57,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Planning-WSG-USDA-sample-sizes-and-equipment-for-spring-oyster-rearing/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4837,7 +4852,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-02-02-WSG-USDA-Hatchery-Day---Assessing-lifestage-carry-over-project",
       "label": "WSG USDA Hatchery Day - Assessing lifestage carry over project",
       "type": "notebook",
-      "degree": 46,
+      "degree": 47,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/WSG-USDA-Hatchery-Day---Assessing-lifestage-carry-over-project/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4848,7 +4863,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-02-05-Oyster-USDA-WSG-Project-Planning",
       "label": "Oyster USDA WSG Project Planning 5 Feb 2024",
       "type": "notebook",
-      "degree": 33,
+      "degree": 34,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Oyster-USDA-WSG-Project-Planning/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4892,7 +4907,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-02-20-Mcapitata-Larval-Thermal-Tolerance-Project-NCBI-upload",
       "label": "Raw sequence downloads and NCBI SRA uploads for M. capitata larval thermal tolerance project",
       "type": "notebook",
-      "degree": 36,
+      "degree": 35,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Mcapitata-Larval-Thermal-Tolerance-Project-NCBI-upload/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4903,7 +4918,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-02-23-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project",
       "label": "QC of RNAseq files for Montipora capitata larval thermal tolerance 2023 project",
       "type": "notebook",
-      "degree": 29,
+      "degree": 28,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4969,7 +4984,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-03-05-Oyster-Individual-Growth-and-New-Seed-Exposures",
       "label": "Point Whitney field day to start individual growth experiment and plan for new seed exposure work",
       "type": "notebook",
-      "degree": 39,
+      "degree": 40,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Oyster-Individual-Growth-and-New-Seed-Exposures/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -4991,7 +5006,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-03-11-Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes",
       "label": "Washington Sea Grant Shellfish Growers Meeting Notes",
       "type": "notebook",
-      "degree": 74,
+      "degree": 75,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5002,7 +5017,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-03-19-Hatchery-Day-Continuing-Spat-Exposures",
       "label": "Hatchery day at Point Whitney to continue seed stress exposures",
       "type": "notebook",
-      "degree": 27,
+      "degree": 28,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hatchery-Day-Continuing-Spat-Exposures/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5101,7 +5116,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-04-02-April-2024-Goals",
       "label": "April 2024 Goals",
       "type": "notebook",
-      "degree": 28,
+      "degree": 29,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/April-2024-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5123,7 +5138,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-04-12-Mcapitata-Larval-Thermal-Tolerance-Project-Topoff-Sequencing_NCBI-upload-2",
       "label": "Raw sequence downloads and NCBI SRA uploads for M. capitata larval thermal tolerance project top off sequencing second upload",
       "type": "notebook",
-      "degree": 36,
+      "degree": 35,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Mcapitata-Larval-Thermal-Tolerance-Project-Topoff-Sequencing_NCBI-upload-2/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5134,7 +5149,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-04-13-Toppoff-Sequencing-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project",
       "label": "QC of top off RNAseq files for Montipora capitata larval thermal tolerance 2023 project",
       "type": "notebook",
-      "degree": 27,
+      "degree": 26,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Toppoff-Sequencing-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5145,7 +5160,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-04-13-UT-Sydney-Lipid-Metabolite-Processing",
       "label": "UT Sydney processing for lipidomics and metabolomics for Hawaii 2023 project",
       "type": "notebook",
-      "degree": 27,
+      "degree": 26,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/UT-Sydney-Lipid-Metabolite-Processing/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5178,7 +5193,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-05-01-May-2024-Goals",
       "label": "May 2024 Goals",
       "type": "notebook",
-      "degree": 43,
+      "degree": 44,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/May-2024-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5244,7 +5259,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-05-24-Hatchery-field-day-at-Point-Whitney-May-22-2024",
       "label": "Hatchery field day at Point Whitney May 22 2024",
       "type": "notebook",
-      "degree": 38,
+      "degree": 37,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hatchery-field-day-at-Point-Whitney-May-22-2024/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5288,7 +5303,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-06-04-Prepare-Westcott-outplants-at-Point-Whitney-June-4-2024",
       "label": "Preparing Westcott outplants at Point Whitney on June 4 2024",
       "type": "notebook",
-      "degree": 30,
+      "degree": 29,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Prepare-Westcott-outplants-at-Point-Whitney-June-4-2024/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5299,7 +5314,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-06-04-Upcoming-oyster-projects-and-to-do-list",
       "label": "Upcoming oyster projects and to do lists",
       "type": "notebook",
-      "degree": 21,
+      "degree": 22,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Upcoming-oyster-projects-and-to-do-list/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5310,7 +5325,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-06-10-Hawaii-2023-Larval-Tolerance-ITS2-Analysis-Part-1",
       "label": "Hawaii 2023 Larval Tolerance project ITS2 Analysis Part 1",
       "type": "notebook",
-      "degree": 11,
+      "degree": 10,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hawaii-2023-Larval-Tolerance-ITS2-Analysis-Part-1/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5321,7 +5336,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-06-11-NCBI-upload-for-Montipora-capitata-larval-tolerance-ITS2-sequences",
       "label": "NCBI upload for Montipora capitata larval tolerance ITS2 sequences",
       "type": "notebook",
-      "degree": 15,
+      "degree": 14,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/NCBI-upload-for-Montipora-capitata-larval-tolerance-ITS2-sequences/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5365,7 +5380,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-06-19-Point-Whitney-Field-Day-June-19-2024",
       "label": "Field day at Point Whitney June 19 2024",
       "type": "notebook",
-      "degree": 40,
+      "degree": 41,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Point-Whitney-Field-Day-June-19-2024/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5398,7 +5413,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-06-26-DESeq-LRT-and-Functional-Enrichment-Analysis-of-Mcap2020-TagSeq-Data",
       "label": "DESeq LRT and Functional Enrichment Analysis of Mcap2020 TagSeq Data",
       "type": "notebook",
-      "degree": 48,
+      "degree": 49,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/DESeq-LRT-and-Functional-Enrichment-Analysis-of-Mcap2020-TagSeq-Data/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5552,7 +5567,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-09-30-Preliminary-lipidomic-and-metabolomics-analysis-of-Hawaii-2023-larval-data",
       "label": "Preliminary lipidomic and metabolomics analysis of Hawaii 2023 larval data",
       "type": "notebook",
-      "degree": 39,
+      "degree": 38,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Preliminary-lipidomic-and-metabolomics-analysis-of-Hawaii-2023-larval-data/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5607,7 +5622,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-10-08-Analysis-of-Effort-D-oyster-lab-survival-tests",
       "label": "Analysis of Effort D oyster lab survival tests",
       "type": "notebook",
-      "degree": 46,
+      "degree": 45,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Analysis-of-Effort-D-oyster-lab-survival-tests/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5673,7 +5688,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2024-10-25-Analysis-of-Efforts-oyster-lab-survival-tests",
       "label": "Analysis of Efforts BDE oyster lab survival tests",
       "type": "notebook",
-      "degree": 44,
+      "degree": 43,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Analysis-of-Efforts-oyster-lab-survival-tests/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5882,7 +5897,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-01-07-Point-Whitney-Field-Day-7-Jan-2025",
       "label": "Point Whitney Field Day 7 Jan 2025",
       "type": "notebook",
-      "degree": 46,
+      "degree": 47,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Point-Whitney-Field-Day-7-Jan-2025/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -5981,7 +5996,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-02-01-February-2025-Goals",
       "label": "February 2025 Goals",
       "type": "notebook",
-      "degree": 56,
+      "degree": 57,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/February-2025-Goals/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6003,7 +6018,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-02-13-Testing-CO2-bubbling-in-FTR",
       "label": "Testing CO2 bubbling in FTR",
       "type": "notebook",
-      "degree": 50,
+      "degree": 49,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Testing-CO2-bubbling-in-FTR/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6080,7 +6095,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-03-07-PolyIC-Seed-RNAseq-Planning",
       "label": "PolyIC Seed RNAseq Planning",
       "type": "notebook",
-      "degree": 49,
+      "degree": 48,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/PolyIC-Seed-RNAseq-Planning/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6487,7 +6502,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-06-16-Field-outplants-at-Manchester",
       "label": "Field outplants at Manchester",
       "type": "notebook",
-      "degree": 48,
+      "degree": 47,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Field-outplants-at-Manchester/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6586,7 +6601,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-07-17-Checking-field-outplants-at-Manchester",
       "label": "Checking field outplants at Manchester",
       "type": "notebook",
-      "degree": 47,
+      "degree": 46,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Checking-field-outplants-at-Manchester/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6784,7 +6799,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-09-23-Assessing-field-outplants-at-Manchester",
       "label": "Assessing field outplants at Manchester",
       "type": "notebook",
-      "degree": 48,
+      "degree": 47,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Assessing-field-outplants-at-Manchester/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6806,7 +6821,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-09-29-Downloading-Moorea-2023-RNAseq-files-from-Genohub",
       "label": "Download and QC of Moorea 2023 RNAseq files with NCBI upload",
       "type": "notebook",
-      "degree": 34,
+      "degree": 33,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Downloading-Moorea-2023-RNAseq-files-from-Genohub/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6817,7 +6832,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-09-29-Growth-analysis-of-outplants-at-Manchester",
       "label": "Growth analysis of outplants Manchester",
       "type": "notebook",
-      "degree": 47,
+      "degree": 46,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Growth-analysis-of-outplants-at-Manchester/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6872,7 +6887,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-10-16-10K-growth-analysis",
       "label": "10K outplant growth analysis",
       "type": "notebook",
-      "degree": 45,
+      "degree": 46,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/10K-growth-analysis/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6927,7 +6942,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-10-29-Preparations-for-winter-at-Point-Whitney",
       "label": "Preparations for over wintering at Point Whitney",
       "type": "notebook",
-      "degree": 43,
+      "degree": 44,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Preparations-for-winter-at-Point-Whitney/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -6971,7 +6986,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-11-18-ASCA-RNAseq-Analysis-Temperature-Parent-Effects",
       "label": "ASCA Analysis of Temperature and Parent Effects on Gene Expression",
       "type": "notebook",
-      "degree": 48,
+      "degree": 47,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ASCA-RNAseq-Analysis-Temperature-Parent-Effects/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -7070,7 +7085,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2025-12-19-ASCA-Analysis-Methods-RNAseq-Lipids",
       "label": "ASCA Analysis for RNAseq and Lipidomics Data for the 2023 Hawaii project",
       "type": "notebook",
-      "degree": 53,
+      "degree": 54,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ASCA-Analysis-Methods-RNAseq-Lipids/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -7092,7 +7107,7 @@
       "id": "notebook:ASH_Putnam_Lab_Notebook/2026-01-06-Checking-on-field-outplants-at-Manchester",
       "label": "Checking on field outplants at Manchester",
       "type": "notebook",
-      "degree": 48,
+      "degree": 47,
       "url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Checking-on-field-outplants-at-Manchester/",
       "site": "ASH_Putnam_Lab_Notebook",
       "site_title": "ASH Putnam Lab Notebook (Archive)",
@@ -7101,6 +7116,69 @@
     }
   ],
   "links": [
+    {
+      "source": "repo:lab-memory-bot",
+      "target": "species:Lake trout (Salvelinus namaycush)",
+      "relationship": "studies_species",
+      "confidence": 0.9,
+      "evidence": "Detected 'Lake trout (Salvelinus namaycush)' in repo 'lab-memory-bot' text",
+      "source_url": "https://github.com/RobertsLab/lab-memory-bot",
+      "target_url": ""
+    },
+    {
+      "source": "repo:lab-memory-bot",
+      "target": "keyword:conditioning",
+      "relationship": "shares_keyword",
+      "confidence": 0.9,
+      "evidence": "Detected 'conditioning' in repo 'lab-memory-bot' text",
+      "source_url": "https://github.com/RobertsLab/lab-memory-bot",
+      "target_url": ""
+    },
+    {
+      "source": "repo:lab-memory-bot",
+      "target": "keyword:klone",
+      "relationship": "shares_keyword",
+      "confidence": 0.9,
+      "evidence": "Detected 'klone' in repo 'lab-memory-bot' text",
+      "source_url": "https://github.com/RobertsLab/lab-memory-bot",
+      "target_url": ""
+    },
+    {
+      "source": "repo:lab-memory-bot",
+      "target": "project:Lake trout genome",
+      "relationship": "part_of_project",
+      "confidence": 0.9,
+      "evidence": "Detected 'Lake trout genome' in repo 'lab-memory-bot' text",
+      "source_url": "https://github.com/RobertsLab/lab-memory-bot",
+      "target_url": ""
+    },
+    {
+      "source": "repo:lab-memory-bot",
+      "target": "dataset:gannet",
+      "relationship": "links_to",
+      "confidence": 0.9,
+      "evidence": "Repo 'lab-memory-bot' references dataset host 'gannet'",
+      "source_url": "https://github.com/RobertsLab/lab-memory-bot",
+      "target_url": ""
+    },
+    {
+      "source": "repo:lab-memory-bot",
+      "target": "dataset:owl",
+      "relationship": "links_to",
+      "confidence": 0.9,
+      "evidence": "Repo 'lab-memory-bot' references dataset host 'owl'",
+      "source_url": "https://github.com/RobertsLab/lab-memory-bot",
+      "target_url": ""
+    },
+    {
+      "source": "repo:lab-memory-bot",
+      "target": "dataset:raven",
+      "relationship": "links_to",
+      "confidence": 0.9,
+      "evidence": "Repo 'lab-memory-bot' references dataset host 'raven'",
+      "source_url": "https://github.com/RobertsLab/lab-memory-bot",
+      "target_url": ""
+    },
     {
       "source": "repo:project-virginica-genomics",
       "target": "species:Eastern oyster (Crassostrea virginica)",
@@ -7332,15 +7410,6 @@
       "relationship": "shares_keyword",
       "confidence": 0.9,
       "evidence": "Detected 'resazurin' in repo 'resources' text",
-      "source_url": "https://github.com/RobertsLab/resources",
-      "target_url": ""
-    },
-    {
-      "source": "repo:resources",
-      "target": "keyword:thermal",
-      "relationship": "shares_keyword",
-      "confidence": 0.9,
-      "evidence": "Detected 'thermal' in repo 'resources' text",
       "source_url": "https://github.com/RobertsLab/resources",
       "target_url": ""
     },
@@ -35048,12 +35117,30 @@
     },
     {
       "source": "notebook:tumbling-oysters/82-trout-recip-pav",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Lake trout (Salvelinus namaycush)",
+      "source_url": "https://sr320.github.io/tumbling-oysters/posts/82-trout-recip-pav/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:tumbling-oysters/82-trout-recip-pav",
       "target": "repo:project-lake-trout",
       "relationship": "mentions",
       "confidence": 0.8,
       "evidence": "Notebook '82-trout-recip-pav' mentions repo token(s) trout matching 'project-lake-trout'",
       "source_url": "https://sr320.github.io/tumbling-oysters/posts/82-trout-recip-pav/index.html",
       "target_url": "https://github.com/RobertsLab/project-lake-trout"
+    },
+    {
+      "source": "notebook:tumbling-oysters/81-trout-mapping-diff",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://sr320.github.io/tumbling-oysters/posts/81-trout-mapping-diff/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:tumbling-oysters/81-trout-mapping-diff",
@@ -35111,6 +35198,15 @@
     },
     {
       "source": "notebook:tumbling-oysters/79-trout-synteny",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://sr320.github.io/tumbling-oysters/posts/79-trout-synteny/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:tumbling-oysters/79-trout-synteny",
       "target": "repo:project-lake-trout",
       "relationship": "mentions",
       "confidence": 0.8,
@@ -35135,6 +35231,15 @@
       "evidence": "Weak overlap: Orthology / synteny",
       "source_url": "https://sr320.github.io/tumbling-oysters/posts/79-trout-synteny/index.html",
       "target_url": "https://github.com/RobertsLab/MOPE"
+    },
+    {
+      "source": "notebook:tumbling-oysters/78-trout-lift-over",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://sr320.github.io/tumbling-oysters/posts/78-trout-lift-over/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:tumbling-oysters/78-trout-lift-over",
@@ -35180,6 +35285,15 @@
       "evidence": "Shared project: Priming / environmental memory",
       "source_url": "https://sr320.github.io/tumbling-oysters/posts/78-priming-w2/index.html",
       "target_url": "https://github.com/RobertsLab/project-gigas-carryover"
+    },
+    {
+      "source": "notebook:tumbling-oysters/76-lake-trout-gene-pheno",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://sr320.github.io/tumbling-oysters/posts/76-lake-trout-gene-pheno/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:tumbling-oysters/76-lake-trout-gene-pheno",
@@ -36251,6 +36365,15 @@
       "evidence": "Weak overlap: Metabarcoding / eDNA / taxonomy",
       "source_url": "https://sr320.github.io/tumbling-oysters/posts/42-megan/index.html",
       "target_url": "https://github.com/RobertsLab/laby-18s"
+    },
+    {
+      "source": "notebook:tumbling-oysters/38-klone",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: klone",
+      "source_url": "https://sr320.github.io/tumbling-oysters/posts/38-klone/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:tumbling-oysters/38-klone",
@@ -42959,6 +43082,15 @@
     },
     {
       "source": "notebook:sams-notebook/2026-04-10-Genome-Comparisons---Lake-Trout-PacBio-Assemblies-Flye-vs-hifiasm-Using-QUAST",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-04-10-Genome-Comparisons---Lake-Trout-PacBio-Assemblies-Flye-vs-hifiasm-Using-QUAST/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-04-10-Genome-Comparisons---Lake-Trout-PacBio-Assemblies-Flye-vs-hifiasm-Using-QUAST",
       "target": "repo:project-virginica-genomics",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -43562,6 +43694,15 @@
     },
     {
       "source": "notebook:sams-notebook/2026-03-31-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-31-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-03-31-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
       "target": "repo:project-virginica-genomics",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -43811,6 +43952,15 @@
       "evidence": "Weak overlap: genome",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-31-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
       "target_url": "https://github.com/RobertsLab/Paper-DNR-Geoduck-Proteomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-03-31-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-31-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:sams-notebook/2026-03-31-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-hifiasm-on-Hyak",
@@ -44345,6 +44495,15 @@
     },
     {
       "source": "notebook:sams-notebook/2026-03-26-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-Flye",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-26-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-Flye/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-03-26-Genome-Assembly---S.namaycush-Lean-Ecotype-with-PacBio-HiFi-Reads-Using-Flye",
       "target": "repo:project-virginica-genomics",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -44597,6 +44756,15 @@
     },
     {
       "source": "notebook:sams-notebook/2026-03-26-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-Flye",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-26-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-Flye/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-03-26-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-Flye",
       "target": "repo:project-virginica-genomics",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -44846,6 +45014,15 @@
       "evidence": "Weak overlap: genome",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-26-Genome-Assembly---S.namaycush-Siscowet-Ecotype-with-PacBio-HiFi-Reads-Using-Flye/index.html",
       "target_url": "https://github.com/RobertsLab/Paper-DNR-Geoduck-Proteomics"
+    },
+    {
+      "source": "notebook:sams-notebook/2026-03-05-Software-Installation---EGAPx-and-FCS-GX-on-Klone",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: klone",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2026/2026-03-05-Software-Installation---EGAPx-and-FCS-GX-on-Klone/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:sams-notebook/2026-03-05-Software-Installation---EGAPx-and-FCS-GX-on-Klone",
@@ -45854,6 +46031,15 @@
       "evidence": "Notebook post '2025-11-06-Software-Installation---Shiny-App-Server-on-Raven' links directly to github.com/RobertsLab/resources",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-11-06-Software-Installation---Shiny-App-Server-on-Raven/index.html",
       "target_url": "https://github.com/RobertsLab/resources"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-10-23-Demultiplexing---S.namaychush-PacBio-Sequencing-Using-Lima",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-10-23-Demultiplexing---S.namaychush-PacBio-Sequencing-Using-Lima/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:sams-notebook/2025-10-23-Demultiplexing---S.namaychush-PacBio-Sequencing-Using-Lima",
@@ -47342,6 +47528,15 @@
     },
     {
       "source": "notebook:sams-notebook/2025-07-08-DNA-Isolation-Quantification-and-Concentration---S.namaycush-Siscowet-Liver-Samples-Using-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-07-08-DNA-Isolation-Quantification-and-Concentration---S.namaycush-Siscowet-Liver-Samples-Using-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-07-08-DNA-Isolation-Quantification-and-Concentration---S.namaycush-Siscowet-Liver-Samples-Using-Zymo-Quick-DNA-RNA-MiniPrep-Plus-Kit",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -48818,6 +49013,15 @@
     },
     {
       "source": "notebook:sams-notebook/2025-05-13-RNA-Quantification---C.gigas-Lifestage-Carryover-RNA-Samples-Using-Qubit-High-Sensitivity-RNA-Assay",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-05-13-RNA-Quantification---C.gigas-Lifestage-Carryover-RNA-Samples-Using-Qubit-High-Sensitivity-RNA-Assay/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-05-13-RNA-Quantification---C.gigas-Lifestage-Carryover-RNA-Samples-Using-Qubit-High-Sensitivity-RNA-Assay",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -50042,6 +50246,15 @@
     },
     {
       "source": "notebook:sams-notebook/2025-03-10-DNA-Concentration---S.namaycush-DNA-from-20250220-Using-SpeedVac",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-03-10-DNA-Concentration---S.namaycush-DNA-from-20250220-Using-SpeedVac/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-03-10-DNA-Concentration---S.namaycush-DNA-from-20250220-Using-SpeedVac",
       "target": "repo:resources",
       "relationship": "links_to",
       "confidence": 1.0,
@@ -50057,6 +50270,15 @@
       "evidence": "Notebook '2025-03-10-DNA-Concentration---S.namaycush-DNA-from-20250220-Using-SpeedVac' mentions repo token(s) trout matching 'project-lake-trout'",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-03-10-DNA-Concentration---S.namaycush-DNA-from-20250220-Using-SpeedVac/index.html",
       "target_url": "https://github.com/RobertsLab/project-lake-trout"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-02-20-DNA-Isolation-and-Quantification---S.namaycush-Liver",
+      "target": "repo:lab-memory-bot",
+      "relationship": "part_of_project",
+      "confidence": 0.6,
+      "evidence": "Shared project: Lake trout genome",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-02-20-DNA-Isolation-and-Quantification---S.namaycush-Liver/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:sams-notebook/2025-02-20-DNA-Isolation-and-Quantification---S.namaycush-Liver",
@@ -50654,6 +50876,15 @@
     },
     {
       "source": "notebook:sams-notebook/2025-01-02-Bismark-Alignments---A.pulchra-Trimmed-Reads-Using-Bismark-on-Hyak",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: klone",
+      "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-01-02-Bismark-Alignments---A.pulchra-Trimmed-Reads-Using-Bismark-on-Hyak/index.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:sams-notebook/2025-01-02-Bismark-Alignments---A.pulchra-Trimmed-Reads-Using-Bismark-on-Hyak",
       "target": "repo:project-virginica-genomics",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -51164,6 +51395,15 @@
       "evidence": "Weak overlap: DNA methylation, methylation",
       "source_url": "https://robertslab.github.io/sams-notebook/posts/2025/2025-01-02-Bisulfite-Genome---A.pulchra-BS-Genome-Using-Bismark/index.html",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ahuffmyer/2025-12-19-asca",
+      "target": "repo:lab-memory-bot",
+      "relationship": "mentions",
+      "confidence": 0.8,
+      "evidence": "Notebook '2025-12-19-asca' mentions repo token(s) lab, memory matching 'lab-memory-bot'",
+      "source_url": "https://ahuffmyer.github.io/posts/2025-12-19-asca.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ahuffmyer/2025-12-19-asca",
@@ -52418,15 +52658,6 @@
     },
     {
       "source": "notebook:ahuffmyer/2026-01-06-manchester",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/posts/2026-01-06-manchester.html",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ahuffmyer/2026-01-06-manchester",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -53363,12 +53594,12 @@
     },
     {
       "source": "notebook:ahuffmyer/2026-02-02-goosepointgrowth",
-      "target": "repo:resources",
+      "target": "repo:lab-memory-bot",
       "relationship": "possible_connection",
       "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
+      "evidence": "Weak overlap: conditioning",
       "source_url": "https://ahuffmyer.github.io/posts/2026-02-02-goosepointgrowth.html",
-      "target_url": "https://github.com/RobertsLab/resources"
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ahuffmyer/2026-02-02-goosepointgrowth",
@@ -54053,15 +54284,6 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/posts/2026-05-01-goals.html",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
-    },
-    {
-      "source": "notebook:ahuffmyer/2026-05-18-protocol-westcott-hardening",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/posts/2026-05-18-protocol-westcott-hardening.html",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ahuffmyer/2026-05-18-protocol-westcott-hardening",
@@ -54809,6 +55031,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/posts/2026-05-23-goose-point-assessment.html",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ahuffmyer/2026-05-28-manchester-assessment",
+      "target": "repo:lab-memory-bot",
+      "relationship": "mentions",
+      "confidence": 0.8,
+      "evidence": "Notebook '2026-05-28-manchester-assessment' mentions repo token(s) lab, memory matching 'lab-memory-bot'",
+      "source_url": "https://ahuffmyer.github.io/posts/2026-05-28-manchester-assessment.html",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ahuffmyer/2026-05-28-manchester-assessment",
@@ -56036,15 +56267,6 @@
     },
     {
       "source": "notebook:ahuffmyer/2026-06-03-analyzing-manchester-stress-survival",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/posts/2026-06-03-analyzing-manchester-stress-survival.html",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ahuffmyer/2026-06-03-analyzing-manchester-stress-survival",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -56348,15 +56570,6 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/posts/2026-06-03-analyzing-manchester-stress-survival.html",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
-    },
-    {
-      "source": "notebook:ahuffmyer/2026-06-04-point-whitney-seed-hardening",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/posts/2026-06-04-point-whitney-seed-hardening.html",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ahuffmyer/2026-06-04-point-whitney-seed-hardening",
@@ -56717,15 +56930,6 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/posts/2026-06-04-point-whitney-seed-hardening.html",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
-    },
-    {
-      "source": "notebook:ahuffmyer/2026-06-05-campus-seed-hardening",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/posts/2026-06-05-campus-seed-hardening.html",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ahuffmyer/2026-06-05-campus-seed-hardening",
@@ -57437,15 +57641,6 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/posts/2026-06-06-baywater-assessment.html",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
-    },
-    {
-      "source": "notebook:ahuffmyer/2026-06-08-point-whitney-seed-hardening",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/posts/2026-06-08-point-whitney-seed-hardening.html",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ahuffmyer/2026-06-08-point-whitney-seed-hardening",
@@ -61337,6 +61532,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2021-11-01-November-2021-Goals",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/November-2021-Goals/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2021-11-01-November-2021-Goals",
       "target": "repo:SHIELD",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -62192,12 +62396,12 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2021-12-01-December-2021-Goals",
-      "target": "repo:resources",
+      "target": "repo:lab-memory-bot",
       "relationship": "possible_connection",
       "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
+      "evidence": "Weak overlap: conditioning",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/December-2021-Goals/",
-      "target_url": "https://github.com/RobertsLab/resources"
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2021-12-01-December-2021-Goals",
@@ -62450,15 +62654,6 @@
       "evidence": "Weak overlap: Coral (E5 / reef corals)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ITS2-and-16s-Extractions/",
       "target_url": "https://github.com/RobertsLab/marine-stress-data-atlas"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2021-12-22-Pocillopora-acuta-Symbiont-Integration-Moorea-December-2021",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Pocillopora-acuta-Symbiont-Integration-Moorea-December-2021/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2021-12-22-Pocillopora-acuta-Symbiont-Integration-Moorea-December-2021",
@@ -62723,12 +62918,12 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-01-03-January-2022-Goals",
-      "target": "repo:resources",
+      "target": "repo:lab-memory-bot",
       "relationship": "possible_connection",
       "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
+      "evidence": "Weak overlap: conditioning",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/January-2022-Goals/",
-      "target_url": "https://github.com/RobertsLab/resources"
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-01-03-January-2022-Goals",
@@ -63290,12 +63485,12 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-01-31-February-2022-Goals",
-      "target": "repo:resources",
+      "target": "repo:lab-memory-bot",
       "relationship": "possible_connection",
       "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
+      "evidence": "Weak overlap: conditioning",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/February-2022-Goals/",
-      "target_url": "https://github.com/RobertsLab/resources"
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-01-31-February-2022-Goals",
@@ -64064,15 +64259,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-04-08-Montipora-capitata-2021-larval-temperature-experiment-sample-processing",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Montipora-capitata-2021-larval-temperature-experiment-sample-processing/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2022-04-08-Montipora-capitata-2021-larval-temperature-experiment-sample-processing",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -64622,15 +64808,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-05-02-May-2022-Goals",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/May-2022-Goals/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2022-05-02-May-2022-Goals",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -64727,15 +64904,6 @@
       "evidence": "Weak overlap: Coral (E5 / reef corals), Metabolomics",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/May-2022-Goals/",
       "target_url": "https://github.com/RobertsLab/marine-stress-data-atlas"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2022-06-01-June-2022-Goals",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/June-2022-Goals/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-06-01-June-2022-Goals",
@@ -65900,15 +66068,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-09-18-Moorea-2022-Coral-Spawning-and-Field-Expedition-Daily-Entry",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Moorea-2022-Coral-Spawning-and-Field-Expedition-Daily-Entry/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2022-09-18-Moorea-2022-Coral-Spawning-and-Field-Expedition-Daily-Entry",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -66797,15 +66956,6 @@
       "evidence": "Weak overlap: genome",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Symbiont-gene-expression-in-Mcap2020-developmental-time-series/",
       "target_url": "https://github.com/RobertsLab/Paper-DNR-Geoduck-Proteomics"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2022-11-29-Analyzing-Acropora-larval-metabolism-experiment-respirometry-data",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Analyzing-Acropora-larval-metabolism-experiment-respirometry-data/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2022-11-29-Analyzing-Acropora-larval-metabolism-experiment-respirometry-data",
@@ -68231,15 +68381,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2023-03-13-Mcapitata-Larval-Temperature-Experiment-Data-Analysis",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Mcapitata-Larval-Temperature-Experiment-Data-Analysis/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2023-03-13-Mcapitata-Larval-Temperature-Experiment-Data-Analysis",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -69302,15 +69443,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2023-05-04-Process-to-apply-for-US-CITES-export-permit",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Process-to-apply-for-US-CITES-export-permit/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2023-05-04-Process-to-apply-for-US-CITES-export-permit",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -69569,15 +69701,6 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-Deep-Dive-RNAseq-WGCNA-Analysis/",
       "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2023-05-05-E5-Deep-Dive-RNAseq-WGCNA-Analysis",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-Deep-Dive-RNAseq-WGCNA-Analysis/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2023-05-05-E5-Deep-Dive-RNAseq-WGCNA-Analysis",
@@ -70103,15 +70226,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2023-06-15-Hawaii-2023-Coral-Spawning-and-Field-Expedition-Daily-Entry",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hawaii-2023-Coral-Spawning-and-Field-Expedition-Daily-Entry/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2023-06-15-Hawaii-2023-Coral-Spawning-and-Field-Expedition-Daily-Entry",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -70559,15 +70673,6 @@
       "evidence": "Weak overlap: temperature",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/July-2023-Goals/",
       "target_url": "https://github.com/RobertsLab/OluridaSurvey2014"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2023-07-31-F1F2-project-data-analysis-Hawaii-2023",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/F1F2-project-data-analysis-Hawaii-2023/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2023-07-31-F1F2-project-data-analysis-Hawaii-2023",
@@ -71912,6 +72017,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-02-Planning-WSG-USDA-sample-sizes-and-equipment-for-spring-oyster-rearing",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Planning-WSG-USDA-sample-sizes-and-equipment-for-spring-oyster-rearing/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-02-Planning-WSG-USDA-sample-sizes-and-equipment-for-spring-oyster-rearing",
       "target": "repo:project-virginica-genomics",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -71924,7 +72038,7 @@
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
-      "evidence": "Weak overlap: DNA methylation, methylation, thermal",
+      "evidence": "Weak overlap: DNA methylation, methylation",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Planning-WSG-USDA-sample-sizes-and-equipment-for-spring-oyster-rearing/",
       "target_url": "https://github.com/RobertsLab/resources"
     },
@@ -72317,6 +72431,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-02-WSG-USDA-Hatchery-Day---Assessing-lifestage-carry-over-project",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/WSG-USDA-Hatchery-Day---Assessing-lifestage-carry-over-project/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-02-WSG-USDA-Hatchery-Day---Assessing-lifestage-carry-over-project",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -72665,6 +72788,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/WSG-USDA-Hatchery-Day---Assessing-lifestage-carry-over-project/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-05-Oyster-USDA-WSG-Project-Planning",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Oyster-USDA-WSG-Project-Planning/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-05-Oyster-USDA-WSG-Project-Planning",
@@ -73226,15 +73358,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-20-Mcapitata-Larval-Thermal-Tolerance-Project-NCBI-upload",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Mcapitata-Larval-Thermal-Tolerance-Project-NCBI-upload/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-20-Mcapitata-Larval-Thermal-Tolerance-Project-NCBI-upload",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -73502,15 +73625,6 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
       "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-23-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-23-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project",
@@ -73955,12 +74069,12 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-28-Lifestage-Carryover-Project-Sampling",
-      "target": "repo:resources",
+      "target": "repo:lab-memory-bot",
       "relationship": "possible_connection",
       "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
+      "evidence": "Weak overlap: conditioning",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Lifestage-Carryover-Project-Sampling/",
-      "target_url": "https://github.com/RobertsLab/resources"
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-02-28-Lifestage-Carryover-Project-Sampling",
@@ -74474,6 +74588,15 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/March-2024-Goals/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-03-05-Oyster-Individual-Growth-and-New-Seed-Exposures",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Oyster-Individual-Growth-and-New-Seed-Exposures/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-03-05-Oyster-Individual-Growth-and-New-Seed-Exposures",
@@ -75062,6 +75185,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-03-11-Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: Lake trout (Salvelinus namaycush)",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-03-11-Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes",
       "target": "repo:project-virginica-genomics",
       "relationship": "mentions",
       "confidence": 0.8,
@@ -75599,6 +75731,15 @@
       "evidence": "Notebook '2024-03-11-Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes' mentions repo token(s) geoduck matching 'project-geoduck-repro'",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Washington-Sea-Grant-Shellfish-Growers-Meeting-Notes/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-03-19-Hatchery-Day-Continuing-Spat-Exposures",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hatchery-Day-Continuing-Spat-Exposures/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-03-19-Hatchery-Day-Continuing-Spat-Exposures",
@@ -76457,6 +76598,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-02-April-2024-Goals",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/April-2024-Goals/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-02-April-2024-Goals",
       "target": "repo:project-virginica-genomics",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -76646,12 +76796,12 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-03-Hatchery-field-day-at-Point-Whitney-April-3-2024",
-      "target": "repo:resources",
+      "target": "repo:lab-memory-bot",
       "relationship": "possible_connection",
       "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
+      "evidence": "Weak overlap: conditioning",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hatchery-field-day-at-Point-Whitney-April-3-2024/",
-      "target_url": "https://github.com/RobertsLab/resources"
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-03-Hatchery-field-day-at-Point-Whitney-April-3-2024",
@@ -77042,15 +77192,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-12-Mcapitata-Larval-Thermal-Tolerance-Project-Topoff-Sequencing_NCBI-upload-2",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Mcapitata-Larval-Thermal-Tolerance-Project-Topoff-Sequencing_NCBI-upload-2/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-12-Mcapitata-Larval-Thermal-Tolerance-Project-Topoff-Sequencing_NCBI-upload-2",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -77321,15 +77462,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-13-Toppoff-Sequencing-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Toppoff-Sequencing-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-13-Toppoff-Sequencing-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -77507,15 +77639,6 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Toppoff-Sequencing-RNAseq-QC-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-13-UT-Sydney-Lipid-Metabolite-Processing",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/UT-Sydney-Lipid-Metabolite-Processing/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-04-13-UT-Sydney-Lipid-Metabolite-Processing",
@@ -77702,7 +77825,7 @@
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
-      "evidence": "Weak overlap: Genome assembly / long-read, thermal",
+      "evidence": "Weak overlap: Genome assembly / long-read",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/RNAseq-Alignment-and-Assembly-for-Mcapitata-Larval-Thermal-Tolerance-Project/",
       "target_url": "https://github.com/RobertsLab/resources"
     },
@@ -77960,12 +78083,12 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-05-01-Hatchery-field-day-at-Point-Whitney-May-1-2024",
-      "target": "repo:resources",
+      "target": "repo:lab-memory-bot",
       "relationship": "possible_connection",
       "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
+      "evidence": "Weak overlap: conditioning",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hatchery-field-day-at-Point-Whitney-May-1-2024/",
-      "target_url": "https://github.com/RobertsLab/resources"
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-05-01-Hatchery-field-day-at-Point-Whitney-May-1-2024",
@@ -78335,6 +78458,15 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hatchery-field-day-at-Point-Whitney-May-1-2024/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-05-01-May-2024-Goals",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/May-2024-Goals/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-05-01-May-2024-Goals",
@@ -78755,7 +78887,7 @@
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
-      "evidence": "Weak overlap: Genome annotation, annotation, thermal",
+      "evidence": "Weak overlap: Genome annotation, annotation",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/DESeq2-Analysis-of-Mcap-2023-RNAseq/",
       "target_url": "https://github.com/RobertsLab/resources"
     },
@@ -79787,15 +79919,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-05-24-Hatchery-field-day-at-Point-Whitney-May-22-2024",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hatchery-field-day-at-Point-Whitney-May-22-2024/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-05-24-Hatchery-field-day-at-Point-Whitney-May-22-2024",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -80687,15 +80810,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-04-Prepare-Westcott-outplants-at-Point-Whitney-June-4-2024",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Prepare-Westcott-outplants-at-Point-Whitney-June-4-2024/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-04-Prepare-Westcott-outplants-at-Point-Whitney-June-4-2024",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -80921,6 +81035,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-04-Upcoming-oyster-projects-and-to-do-list",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Upcoming-oyster-projects-and-to-do-list/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-04-Upcoming-oyster-projects-and-to-do-list",
       "target": "repo:vims-resazurin",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -81065,15 +81188,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-10-Hawaii-2023-Larval-Tolerance-ITS2-Analysis-Part-1",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hawaii-2023-Larval-Tolerance-ITS2-Analysis-Part-1/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-10-Hawaii-2023-Larval-Tolerance-ITS2-Analysis-Part-1",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -81143,15 +81257,6 @@
       "evidence": "Notebook '2024-06-10-Hawaii-2023-Larval-Tolerance-ITS2-Analysis-Part-1' mentions repo token(s) notebook, post matching 'photo-2-notebook-post'",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Hawaii-2023-Larval-Tolerance-ITS2-Analysis-Part-1/",
       "target_url": "https://github.com/RobertsLab/photo-2-notebook-post"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-11-NCBI-upload-for-Montipora-capitata-larval-tolerance-ITS2-sequences",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/NCBI-upload-for-Montipora-capitata-larval-tolerance-ITS2-sequences/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-11-NCBI-upload-for-Montipora-capitata-larval-tolerance-ITS2-sequences",
@@ -81992,6 +82097,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-19-Point-Whitney-Field-Day-June-19-2024",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Point-Whitney-Field-Day-June-19-2024/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-19-Point-Whitney-Field-Day-June-19-2024",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -82691,6 +82805,15 @@
       "evidence": "Weak overlap: temperature",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Goose-Point-Outplanting-June-25-2024/",
       "target_url": "https://github.com/RobertsLab/OluridaSurvey2014"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-26-DESeq-LRT-and-Functional-Enrichment-Analysis-of-Mcap2020-TagSeq-Data",
+      "target": "repo:lab-memory-bot",
+      "relationship": "mentions",
+      "confidence": 0.8,
+      "evidence": "Notebook '2024-06-26-DESeq-LRT-and-Functional-Enrichment-Analysis-of-Mcap2020-TagSeq-Data' mentions repo token(s) lab, memory matching 'lab-memory-bot'",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/DESeq-LRT-and-Functional-Enrichment-Analysis-of-Mcap2020-TagSeq-Data/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-06-26-DESeq-LRT-and-Functional-Enrichment-Analysis-of-Mcap2020-TagSeq-Data",
@@ -86114,15 +86237,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-09-30-Preliminary-lipidomic-and-metabolomics-analysis-of-Hawaii-2023-larval-data",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Preliminary-lipidomic-and-metabolomics-analysis-of-Hawaii-2023-larval-data/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-09-30-Preliminary-lipidomic-and-metabolomics-analysis-of-Hawaii-2023-larval-data",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -87362,15 +87476,6 @@
       "evidence": "Weak overlap: gonad",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Spawning-at-Point-Whitney-7-October-2024/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-10-08-Analysis-of-Effort-D-oyster-lab-survival-tests",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Analysis-of-Effort-D-oyster-lab-survival-tests/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-10-08-Analysis-of-Effort-D-oyster-lab-survival-tests",
@@ -89081,15 +89186,6 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Writing-updates/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2024-10-25-Analysis-of-Efforts-oyster-lab-survival-tests",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Analysis-of-Efforts-oyster-lab-survival-tests/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2024-10-25-Analysis-of-Efforts-oyster-lab-survival-tests",
@@ -92414,6 +92510,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-01-07-Point-Whitney-Field-Day-7-Jan-2025",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Point-Whitney-Field-Day-7-Jan-2025/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-01-07-Point-Whitney-Field-Day-7-Jan-2025",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -95276,6 +95381,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-01-February-2025-Goals",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: klone",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/February-2025-Goals/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-01-February-2025-Goals",
       "target": "repo:project-virginica-genomics",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -95957,15 +96071,6 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Analysis-of-Goose-Point-Growth-Data-Part-1/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-13-Testing-CO2-bubbling-in-FTR",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Testing-CO2-bubbling-in-FTR/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-02-13-Testing-CO2-bubbling-in-FTR",
@@ -98072,15 +98177,6 @@
       "evidence": "Weak overlap: RNA-seq, SNP / variant calling",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/PolyIC-Seed-RNAseq-Planning/",
       "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-03-07-PolyIC-Seed-RNAseq-Planning",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/PolyIC-Seed-RNAseq-Planning/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-03-07-PolyIC-Seed-RNAseq-Planning",
@@ -108020,15 +108116,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-06-16-Field-outplants-at-Manchester",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Field-outplants-at-Manchester/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-06-16-Field-outplants-at-Manchester",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -110717,15 +110804,6 @@
       "evidence": "Weak overlap: Pacific oyster (Crassostrea/Magallana gigas)",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Outplanting-polyIC-oysters-at-Sequim-Bay/",
       "target_url": "https://github.com/RobertsLab/paper-gigas-metaanalysis"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-07-17-Checking-field-outplants-at-Manchester",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Checking-field-outplants-at-Manchester/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-07-17-Checking-field-outplants-at-Manchester",
@@ -115805,15 +115883,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-09-23-Assessing-field-outplants-at-Manchester",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Assessing-field-outplants-at-Manchester/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-09-23-Assessing-field-outplants-at-Manchester",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -116444,15 +116513,6 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-09-29-Downloading-Moorea-2023-RNAseq-files-from-Genohub",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Downloading-Moorea-2023-RNAseq-files-from-Genohub/",
-      "target_url": "https://github.com/RobertsLab/resources"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-09-29-Downloading-Moorea-2023-RNAseq-files-from-Genohub",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -116675,15 +116735,6 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Downloading-Moorea-2023-RNAseq-files-from-Genohub/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-09-29-Growth-analysis-of-outplants-at-Manchester",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Growth-analysis-of-outplants-at-Manchester/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-09-29-Growth-analysis-of-outplants-at-Manchester",
@@ -118208,6 +118259,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-10-16-10K-growth-analysis",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/10K-growth-analysis/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-10-16-10K-growth-analysis",
       "target": "repo:resazurin-explorer",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -118706,7 +118766,7 @@
       "target": "repo:resources",
       "relationship": "possible_connection",
       "confidence": 0.2,
-      "evidence": "Weak overlap: Genome annotation, Genome assembly / long-read, annotation, genome, thermal",
+      "evidence": "Weak overlap: Genome annotation, Genome assembly / long-read, annotation, genome",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Reanalyze-Hawaii-2023-RNAseq-on-Unity/",
       "target_url": "https://github.com/RobertsLab/resources"
     },
@@ -119420,6 +119480,15 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/E5-ortholog-WGCNA-physiology-correlations/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-10-29-Preparations-for-winter-at-Point-Whitney",
+      "target": "repo:lab-memory-bot",
+      "relationship": "possible_connection",
+      "confidence": 0.2,
+      "evidence": "Weak overlap: conditioning",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Preparations-for-winter-at-Point-Whitney/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-10-29-Preparations-for-winter-at-Point-Whitney",
@@ -120266,15 +120335,6 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ASCA-RNAseq-Analysis-Temperature-Parent-Effects/",
       "target_url": "https://github.com/RobertsLab/project-virginica-genomics"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-11-18-ASCA-RNAseq-Analysis-Temperature-Parent-Effects",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ASCA-RNAseq-Analysis-Temperature-Parent-Effects/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-11-18-ASCA-RNAseq-Analysis-Temperature-Parent-Effects",
@@ -122978,6 +123038,15 @@
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2025-12-19-ASCA-Analysis-Methods-RNAseq-Lipids",
+      "target": "repo:lab-memory-bot",
+      "relationship": "mentions",
+      "confidence": 0.8,
+      "evidence": "Notebook '2025-12-19-ASCA-Analysis-Methods-RNAseq-Lipids' mentions repo token(s) lab, memory matching 'lab-memory-bot'",
+      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/ASCA-Analysis-Methods-RNAseq-Lipids/",
+      "target_url": "https://github.com/RobertsLab/lab-memory-bot"
+    },
+    {
+      "source": "notebook:ASH_Putnam_Lab_Notebook/2025-12-19-ASCA-Analysis-Methods-RNAseq-Lipids",
       "target": "repo:project-virginica-genomics",
       "relationship": "possible_connection",
       "confidence": 0.2,
@@ -123551,15 +123620,6 @@
       "evidence": "Weak overlap: RNA-seq",
       "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/January-2025-Goals/",
       "target_url": "https://github.com/RobertsLab/project-geoduck-repro"
-    },
-    {
-      "source": "notebook:ASH_Putnam_Lab_Notebook/2026-01-06-Checking-on-field-outplants-at-Manchester",
-      "target": "repo:resources",
-      "relationship": "possible_connection",
-      "confidence": 0.2,
-      "evidence": "Weak overlap: thermal",
-      "source_url": "https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/Checking-on-field-outplants-at-Manchester/",
-      "target_url": "https://github.com/RobertsLab/resources"
     },
     {
       "source": "notebook:ASH_Putnam_Lab_Notebook/2026-01-06-Checking-on-field-outplants-at-Manchester",
